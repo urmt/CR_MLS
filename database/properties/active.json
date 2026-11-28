@@ -1,81 +1,6 @@
 {
   "properties": [
     {
-      "title": "US$1.8M – 24-Acre Herradura Estate Near Los Sueños",
-      "price_text": "₡900,000,000",
-      "price_usd": 1800000,
-      "location": "hace 40 min97000ft2Herradura, Garabito, Puntarenas",
-      "url": "https://www.craigslist.org/view/d/us18m-24-acre-herradura-estate-near-los/7xVvgR7QseAG3a5vpuZ84Q?lang=es&cc=mx",
-      "images": [
-        "https://www.craigslist.org/images/d/7957750268/empty.png"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "luxury",
-      "scraped_at": "2026-08-30T20:19:45.348Z",
-      "id": "1845b239f4cd"
-    },
-    {
-      "title": "US$1.8M – 24-Acre Herradura Estate Near Los Sueños",
-      "price_text": "₡900,000,000",
-      "price_usd": 1800000,
-      "location": "hace 40 min97000ft2Herradura, Garabito, Puntarenas",
-      "url": "https://www.craigslist.org/view/d/us18m-24-acre-herradura-estate-near-los/7xVvgR7QseAG3a5vpuZ84Q?lang=es&cc=mx",
-      "images": [
-        "https://www.craigslist.org/images/d/7957750268/empty.png"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "luxury",
-      "scraped_at": "2026-08-30T20:19:50.239Z",
-      "id": "1845b239f4cd"
-    },
-    {
-      "title": "US$1.8M – 24-Acre Herradura Estate Near Los Sueños",
-      "price_text": "₡900,000,000",
-      "price_usd": 1800000,
-      "location": "hace 40 min97000ft2Herradura, Garabito, Puntarenas",
-      "url": "https://www.craigslist.org/view/d/us18m-24-acre-herradura-estate-near-los/7xVvgR7QseAG3a5vpuZ84Q?lang=es&cc=mx",
-      "images": [
-        "https://www.craigslist.org/images/d/7957750268/empty.png"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "luxury",
-      "scraped_at": "2026-08-30T20:19:55.088Z",
-      "id": "1845b239f4cd"
-    },
-    {
-      "title": "US$1.8M – 24-Acre Herradura Estate Near Los Sueños",
-      "price_text": "₡900,000,000",
-      "price_usd": 1800000,
-      "location": "hace 40 min97000ft2Herradura, Garabito, Puntarenas",
-      "url": "https://www.craigslist.org/view/d/us18m-24-acre-herradura-estate-near-los/7xVvgR7QseAG3a5vpuZ84Q?lang=es&cc=mx",
-      "images": [
-        "https://www.craigslist.org/images/d/7957750268/empty.png"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "luxury",
-      "scraped_at": "2026-08-30T20:19:59.927Z",
-      "id": "1845b239f4cd"
-    },
-    {
-      "title": "US$1.8M – 24-Acre Herradura Estate Near Los Sueños",
-      "price_text": "₡900,000,000",
-      "price_usd": 1800000,
-      "location": "hace 40 min97000ft2Herradura, Garabito, Puntarenas",
-      "url": "https://www.craigslist.org/view/d/us18m-24-acre-herradura-estate-near-los/7xVvgR7QseAG3a5vpuZ84Q?lang=es&cc=mx",
-      "images": [
-        "https://www.craigslist.org/images/d/7957750268/empty.png"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "luxury",
-      "scraped_at": "2026-08-30T20:20:04.791Z",
-      "id": "1845b239f4cd"
-    },
-    {
       "title": "Beachfront Property",
       "price_text": "₡315,000,000",
       "price_usd": 630000,
@@ -20687,6 +20612,6 @@
       "id": "68f2f4583d58"
     }
   ],
-  "last_updated": "2026-11-28T23:13:11.371Z",
+  "last_updated": "2026-11-28T23:13:45.044Z",
   "total_count": 402
 }
