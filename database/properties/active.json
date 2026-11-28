@@ -20235,8 +20235,308 @@
       "category": "residential",
       "scraped_at": "2026-11-27T15:53:26.624Z",
       "id": "118565c4f81c"
+    },
+    {
+      "title": "Beautiful home in condominium, Santo Domingo de Heredia 1,770 sq. mtrs",
+      "price_text": "₡250,000,000",
+      "price_usd": 500000,
+      "location": "hace 2 h4br1770ft2Santo Domingo de Heredia",
+      "url": "https://www.craigslist.org/view/d/beautiful-home-in-condominium-santo/5oy2UmGrUT5nLSVydUDmre?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005121619/00Y0Y_dpbyM8FWIcO_0kE09H_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:47:56.893Z",
+      "id": "bddc84748095"
+    },
+    {
+      "title": "Land with view, San Rafael Heredia, 1,713 sq. mtrs.",
+      "price_text": "₡180,000,000",
+      "price_usd": 360000,
+      "location": "hace 2 h1713ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/land-with-view-san-rafael-heredia-1713/frgaiQmDsrnrtXm6GofDZD?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-11-28T14:47:56.932Z",
+      "id": "a355edf3d484"
+    },
+    {
+      "title": "Lor for sale with view, 1,741 sq. mtrs.",
+      "price_text": "₡113,500,000",
+      "price_usd": 227000,
+      "location": "hace 2 h1741ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/lor-for-sale-with-view-1741-sq-mtrs/btdEo1SW2ksJE67bfbtxo1?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:47:56.957Z",
+      "id": "1bccff68a950"
+    },
+    {
+      "title": "Lot with panoramic view,  2,995 sq. mts.",
+      "price_text": "₡95,000,000",
+      "price_usd": 190000,
+      "location": "hace 2 h2995ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/lot-with-panoramic-view-2995-sq-mts/9o9C7PzM7XrUxCRjwS7gvZ?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:47:56.985Z",
+      "id": "3cc88848bb35"
+    },
+    {
+      "title": "Beautiful home in condominium, Santo Domingo de Heredia 1,770 sq. mtrs",
+      "price_text": "₡250,000,000",
+      "price_usd": 500000,
+      "location": "hace 2 h4br1770ft2Santo Domingo de Heredia",
+      "url": "https://www.craigslist.org/view/d/beautiful-home-in-condominium-santo/5oy2UmGrUT5nLSVydUDmre?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005121619/00Y0Y_dpbyM8FWIcO_0kE09H_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:48:01.768Z",
+      "id": "bddc84748095"
+    },
+    {
+      "title": "Land with view, San Rafael Heredia, 1,713 sq. mtrs.",
+      "price_text": "₡180,000,000",
+      "price_usd": 360000,
+      "location": "hace 2 h1713ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/land-with-view-san-rafael-heredia-1713/frgaiQmDsrnrtXm6GofDZD?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-11-28T14:48:01.805Z",
+      "id": "a355edf3d484"
+    },
+    {
+      "title": "Lor for sale with view, 1,741 sq. mtrs.",
+      "price_text": "₡113,500,000",
+      "price_usd": 227000,
+      "location": "hace 2 h1741ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/lor-for-sale-with-view-1741-sq-mtrs/btdEo1SW2ksJE67bfbtxo1?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:48:01.831Z",
+      "id": "1bccff68a950"
+    },
+    {
+      "title": "Lot with panoramic view,  2,995 sq. mts.",
+      "price_text": "₡95,000,000",
+      "price_usd": 190000,
+      "location": "hace 2 h2995ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/lot-with-panoramic-view-2995-sq-mts/9o9C7PzM7XrUxCRjwS7gvZ?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:48:01.859Z",
+      "id": "3cc88848bb35"
+    },
+    {
+      "title": "Beautiful home in condominium, Santo Domingo de Heredia 1,770 sq. mtrs",
+      "price_text": "₡250,000,000",
+      "price_usd": 500000,
+      "location": "hace 2 h4br1770ft2Santo Domingo de Heredia",
+      "url": "https://www.craigslist.org/view/d/beautiful-home-in-condominium-santo/5oy2UmGrUT5nLSVydUDmre?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005121619/00Y0Y_dpbyM8FWIcO_0kE09H_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:48:06.583Z",
+      "id": "bddc84748095"
+    },
+    {
+      "title": "Land with view, San Rafael Heredia, 1,713 sq. mtrs.",
+      "price_text": "₡180,000,000",
+      "price_usd": 360000,
+      "location": "hace 2 h1713ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/land-with-view-san-rafael-heredia-1713/frgaiQmDsrnrtXm6GofDZD?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-11-28T14:48:06.620Z",
+      "id": "a355edf3d484"
+    },
+    {
+      "title": "Lor for sale with view, 1,741 sq. mtrs.",
+      "price_text": "₡113,500,000",
+      "price_usd": 227000,
+      "location": "hace 2 h1741ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/lor-for-sale-with-view-1741-sq-mtrs/btdEo1SW2ksJE67bfbtxo1?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:48:06.647Z",
+      "id": "1bccff68a950"
+    },
+    {
+      "title": "Lot with panoramic view,  2,995 sq. mts.",
+      "price_text": "₡95,000,000",
+      "price_usd": 190000,
+      "location": "hace 2 h2995ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/lot-with-panoramic-view-2995-sq-mts/9o9C7PzM7XrUxCRjwS7gvZ?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:48:06.674Z",
+      "id": "3cc88848bb35"
+    },
+    {
+      "title": "Beautiful home in condominium, Santo Domingo de Heredia 1,770 sq. mtrs",
+      "price_text": "₡250,000,000",
+      "price_usd": 500000,
+      "location": "hace 2 h4br1770ft2Santo Domingo de Heredia",
+      "url": "https://www.craigslist.org/view/d/beautiful-home-in-condominium-santo/5oy2UmGrUT5nLSVydUDmre?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005121619/00Y0Y_dpbyM8FWIcO_0kE09H_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:48:11.361Z",
+      "id": "bddc84748095"
+    },
+    {
+      "title": "Land with view, San Rafael Heredia, 1,713 sq. mtrs.",
+      "price_text": "₡180,000,000",
+      "price_usd": 360000,
+      "location": "hace 2 h1713ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/land-with-view-san-rafael-heredia-1713/frgaiQmDsrnrtXm6GofDZD?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-11-28T14:48:11.399Z",
+      "id": "a355edf3d484"
+    },
+    {
+      "title": "Lor for sale with view, 1,741 sq. mtrs.",
+      "price_text": "₡113,500,000",
+      "price_usd": 227000,
+      "location": "hace 2 h1741ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/lor-for-sale-with-view-1741-sq-mtrs/btdEo1SW2ksJE67bfbtxo1?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:48:11.425Z",
+      "id": "1bccff68a950"
+    },
+    {
+      "title": "Lot with panoramic view,  2,995 sq. mts.",
+      "price_text": "₡95,000,000",
+      "price_usd": 190000,
+      "location": "hace 2 h2995ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/lot-with-panoramic-view-2995-sq-mts/9o9C7PzM7XrUxCRjwS7gvZ?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:48:11.452Z",
+      "id": "3cc88848bb35"
+    },
+    {
+      "title": "Beautiful home in condominium, Santo Domingo de Heredia 1,770 sq. mtrs",
+      "price_text": "₡250,000,000",
+      "price_usd": 500000,
+      "location": "hace 2 h4br1770ft2Santo Domingo de Heredia",
+      "url": "https://www.craigslist.org/view/d/beautiful-home-in-condominium-santo/5oy2UmGrUT5nLSVydUDmre?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005121619/00Y0Y_dpbyM8FWIcO_0kE09H_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:48:16.147Z",
+      "id": "bddc84748095"
+    },
+    {
+      "title": "Land with view, San Rafael Heredia, 1,713 sq. mtrs.",
+      "price_text": "₡180,000,000",
+      "price_usd": 360000,
+      "location": "hace 2 h1713ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/land-with-view-san-rafael-heredia-1713/frgaiQmDsrnrtXm6GofDZD?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-11-28T14:48:16.186Z",
+      "id": "a355edf3d484"
+    },
+    {
+      "title": "Lor for sale with view, 1,741 sq. mtrs.",
+      "price_text": "₡113,500,000",
+      "price_usd": 227000,
+      "location": "hace 2 h1741ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/lor-for-sale-with-view-1741-sq-mtrs/btdEo1SW2ksJE67bfbtxo1?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:48:16.213Z",
+      "id": "1bccff68a950"
+    },
+    {
+      "title": "Lot with panoramic view,  2,995 sq. mts.",
+      "price_text": "₡95,000,000",
+      "price_usd": 190000,
+      "location": "hace 2 h2995ft2Concepcion de San Rafael de Heredia",
+      "url": "https://www.craigslist.org/view/d/lot-with-panoramic-view-2995-sq-mts/9o9C7PzM7XrUxCRjwS7gvZ?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-11-28T14:48:16.240Z",
+      "id": "3cc88848bb35"
     }
   ],
-  "last_updated": "2026-11-28T00:57:52.431Z",
+  "last_updated": "2026-11-28T14:51:52.756Z",
   "total_count": 402
 }
