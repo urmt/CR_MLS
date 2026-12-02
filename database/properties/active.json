@@ -20369,8 +20369,113 @@
       "category": "residential",
       "scraped_at": "2026-11-28T23:09:24.768Z",
       "id": "68f2f4583d58"
+    },
+    {
+      "title": "18 hectares / 44.5 Acres Real Land, Real Life, Zero Plastic",
+      "price_text": "₡370,000,000",
+      "price_usd": 740000,
+      "location": "12/11brSanta Teresa de Cajón",
+      "url": "https://www.craigslist.org/view/d/18-hectares-445-acres-real-land-real/vWV5bHXUUtYgmqjFmTPaiE?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8009419794/00e0e_2dVbMn7znNT_0jm0t2_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-02T09:50:11.474Z",
+      "id": "dbf01fd0def6"
+    },
+    {
+      "title": "18 hectares / 44.5 Acres Real Land, Real Life, Zero Plastic",
+      "price_text": "₡370,000,000",
+      "price_usd": 740000,
+      "location": "12/11brSanta Teresa de Cajón",
+      "url": "https://www.craigslist.org/view/d/18-hectares-445-acres-real-land-real/vWV5bHXUUtYgmqjFmTPaiE?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8009419794/00e0e_2dVbMn7znNT_0jm0t2_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-02T09:50:16.220Z",
+      "id": "dbf01fd0def6"
+    },
+    {
+      "title": "18 hectares / 44.5 Acres Real Land, Real Life, Zero Plastic",
+      "price_text": "₡370,000,000",
+      "price_usd": 740000,
+      "location": "12/11brSanta Teresa de Cajón",
+      "url": "https://www.craigslist.org/view/d/18-hectares-445-acres-real-land-real/vWV5bHXUUtYgmqjFmTPaiE?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8009419794/00e0e_2dVbMn7znNT_0jm0t2_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-02T09:50:20.933Z",
+      "id": "dbf01fd0def6"
+    },
+    {
+      "title": "18 hectares / 44.5 Acres Real Land, Real Life, Zero Plastic",
+      "price_text": "₡370,000,000",
+      "price_usd": 740000,
+      "location": "12/11brSanta Teresa de Cajón",
+      "url": "https://www.craigslist.org/view/d/18-hectares-445-acres-real-land-real/vWV5bHXUUtYgmqjFmTPaiE?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8009419794/00e0e_2dVbMn7znNT_0jm0t2_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-02T09:50:25.646Z",
+      "id": "dbf01fd0def6"
+    },
+    {
+      "title": "18 hectares / 44.5 Acres Real Land, Real Life, Zero Plastic",
+      "price_text": "₡370,000,000",
+      "price_usd": 740000,
+      "location": "12/11brSanta Teresa de Cajón",
+      "url": "https://www.craigslist.org/view/d/18-hectares-445-acres-real-land-real/vWV5bHXUUtYgmqjFmTPaiE?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8009419794/00e0e_2dVbMn7znNT_0jm0t2_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-02T09:50:30.388Z",
+      "id": "dbf01fd0def6"
+    },
+    {
+      "title": "Storage for sale in Calle Blancos ID 16834\n                Commercial, Uruca, San Jose",
+      "price_text": "$870,000",
+      "price_usd": 870000,
+      "location": "Commercial, Uruca, San Jose",
+      "url": "https://www.coldwellbankercostarica.com/property/1-bed-commercial-for-sale-in-uruca/2969",
+      "images": [
+        "https://s3.amazonaws.com/propertybase-clients/00Dd0000000donbEAA/a0C3o000013Bo6E/9l92477bm/midres/Imagen%20de%20WhatsApp%202022-11-21%20a%20las%2011.38.38.jpg"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-02T09:51:38.845Z",
+      "id": "e7531ede611a"
+    },
+    {
+      "title": "La Puerta del Sol Hotel & Garden Bar for Sale in Playas del Coco\n                Hotel / Leisure, Playas Del Coco, Guanacaste",
+      "price_text": "$3,200,000",
+      "price_usd": 3200000,
+      "location": "Hotel / Leisure, Playas Del Coco, Guanacaste",
+      "url": "https://www.coldwellbankercostarica.com/property/9-bed-hotel-leisure-for-sale-in-playas-del-coco/15932",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-02T09:51:51.334Z",
+      "id": "81fd41341130"
     }
   ],
-  "last_updated": "2026-12-01T08:16:56.604Z",
+  "last_updated": "2026-12-02T09:54:12.722Z",
   "total_count": 402
 }
