@@ -20324,8 +20324,38 @@
       "category": "residential",
       "scraped_at": "2026-12-02T09:51:51.334Z",
       "id": "81fd41341130"
+    },
+    {
+      "title": "Income-Producing Mixed-Use Commercial Property in a Prime Location\n                Commercial, Liberia, Guanacaste",
+      "price_text": "$900,000",
+      "price_usd": 900000,
+      "location": "Commercial, Liberia, Guanacaste",
+      "url": "https://www.coldwellbankercostarica.com/property/commercial-for-sale-in-liberia/15937",
+      "images": [
+        "https://s3.amazonaws.com/propertybase-clients/00Dd0000000donbEAA/a0CRN00006xie5J/7dfrgz83r/midres/Untitled.jpg"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-03T14:13:57.988Z",
+      "id": "e7d300cfdea3"
+    },
+    {
+      "title": "Lucero Surf Hotel: Boutique Hotel and Residence in Central Santa Teresa\n                Hotel / Leisure, Santa Teresa, Puntarenas",
+      "price_text": "$2,200,000",
+      "price_usd": 2200000,
+      "location": "Hotel / Leisure, Santa Teresa, Puntarenas",
+      "url": "https://www.coldwellbankercostarica.com/property/8-bed-hotel-leisure-for-sale-in-santa-teresa/15944",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-03T14:14:25.003Z",
+      "id": "706508fb586e"
     }
   ],
-  "last_updated": "2026-12-02T09:54:44.950Z",
+  "last_updated": "2026-12-03T14:16:31.585Z",
   "total_count": 402
 }
