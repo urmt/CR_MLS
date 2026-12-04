@@ -5,6 +5,17 @@
   "next_purge": "2025-10-13T01:22:45.447Z",
   "purge_history": [
     {
+      "timestamp": "2026-12-04T09:29:25.948Z",
+      "purge_days": 90,
+      "results": {
+        "total_active": 1352,
+        "total_pending": 0,
+        "purged_active": 46,
+        "purged_pending": 0,
+        "moved_to_archived": 46
+      }
+    },
+    {
       "timestamp": "2026-12-03T14:17:10.113Z",
       "purge_days": 90,
       "results": {
@@ -322,18 +333,7 @@
         "purged_pending": 0,
         "moved_to_archived": 208
       }
-    },
-    {
-      "timestamp": "2026-11-20T23:34:42.581Z",
-      "purge_days": 90,
-      "results": {
-        "total_active": 1311,
-        "total_pending": 0,
-        "purged_active": 5,
-        "purged_pending": 0,
-        "moved_to_archived": 5
-      }
     }
   ],
-  "last_updated": "2026-12-03T14:17:10.114Z"
+  "last_updated": "2026-12-04T09:29:25.949Z"
 }
