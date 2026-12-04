@@ -20114,8 +20114,173 @@
       "category": "residential",
       "scraped_at": "2026-12-03T14:14:25.003Z",
       "id": "706508fb586e"
+    },
+    {
+      "title": "1 hectare Land with 6 water meter in La Garita for sale",
+      "price_text": "₡110",
+      "price_usd": 0,
+      "location": "hace 3 hTamarindo",
+      "url": "https://www.craigslist.org/view/d/hectare-land-with-water-meter-in-la/76voKpXhoUt8JJKHy1GZoR?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8003360478/00c0c_j2BLRdBFObI_0jc0aw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-04T09:24:59.113Z",
+      "id": "cdbeda0eaf72"
+    },
+    {
+      "title": "¡RESIDENCIA EN VENTA EN LOURDES, DANIEL FLORES, PÉREZ ZELEDÓN!",
+      "price_text": "₡155,000,000",
+      "price_usd": 310000,
+      "location": "hace 5 h5br",
+      "url": "https://www.craigslist.org/view/d/residencia-en-venta-en-lourdes-daniel/mxa9LMmcyvTvgvwoJUxddz?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8010663642/00b0b_2vYTQkuMbNI_0nm0hw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-04T09:24:59.172Z",
+      "id": "35ab463a135d"
+    },
+    {
+      "title": "1 hectare Land with 6 water meter in La Garita for sale",
+      "price_text": "₡110",
+      "price_usd": 0,
+      "location": "hace 3 hTamarindo",
+      "url": "https://www.craigslist.org/view/d/hectare-land-with-water-meter-in-la/76voKpXhoUt8JJKHy1GZoR?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8003360478/00c0c_j2BLRdBFObI_0jc0aw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-04T09:25:03.992Z",
+      "id": "cdbeda0eaf72"
+    },
+    {
+      "title": "¡RESIDENCIA EN VENTA EN LOURDES, DANIEL FLORES, PÉREZ ZELEDÓN!",
+      "price_text": "₡155,000,000",
+      "price_usd": 310000,
+      "location": "hace 5 h5br",
+      "url": "https://www.craigslist.org/view/d/residencia-en-venta-en-lourdes-daniel/mxa9LMmcyvTvgvwoJUxddz?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8010663642/00b0b_2vYTQkuMbNI_0nm0hw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-04T09:25:04.048Z",
+      "id": "35ab463a135d"
+    },
+    {
+      "title": "1 hectare Land with 6 water meter in La Garita for sale",
+      "price_text": "₡110",
+      "price_usd": 0,
+      "location": "hace 3 hTamarindo",
+      "url": "https://www.craigslist.org/view/d/hectare-land-with-water-meter-in-la/76voKpXhoUt8JJKHy1GZoR?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8003360478/00c0c_j2BLRdBFObI_0jc0aw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-04T09:25:08.827Z",
+      "id": "cdbeda0eaf72"
+    },
+    {
+      "title": "¡RESIDENCIA EN VENTA EN LOURDES, DANIEL FLORES, PÉREZ ZELEDÓN!",
+      "price_text": "₡155,000,000",
+      "price_usd": 310000,
+      "location": "hace 5 h5br",
+      "url": "https://www.craigslist.org/view/d/residencia-en-venta-en-lourdes-daniel/mxa9LMmcyvTvgvwoJUxddz?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8010663642/00b0b_2vYTQkuMbNI_0nm0hw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-04T09:25:08.883Z",
+      "id": "35ab463a135d"
+    },
+    {
+      "title": "1 hectare Land with 6 water meter in La Garita for sale",
+      "price_text": "₡110",
+      "price_usd": 0,
+      "location": "hace 3 hTamarindo",
+      "url": "https://www.craigslist.org/view/d/hectare-land-with-water-meter-in-la/76voKpXhoUt8JJKHy1GZoR?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8003360478/00c0c_j2BLRdBFObI_0jc0aw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-04T09:25:13.663Z",
+      "id": "cdbeda0eaf72"
+    },
+    {
+      "title": "¡RESIDENCIA EN VENTA EN LOURDES, DANIEL FLORES, PÉREZ ZELEDÓN!",
+      "price_text": "₡155,000,000",
+      "price_usd": 310000,
+      "location": "hace 5 h5br",
+      "url": "https://www.craigslist.org/view/d/residencia-en-venta-en-lourdes-daniel/mxa9LMmcyvTvgvwoJUxddz?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8010663642/00b0b_2vYTQkuMbNI_0nm0hw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-04T09:25:13.720Z",
+      "id": "35ab463a135d"
+    },
+    {
+      "title": "1 hectare Land with 6 water meter in La Garita for sale",
+      "price_text": "₡110",
+      "price_usd": 0,
+      "location": "hace 3 hTamarindo",
+      "url": "https://www.craigslist.org/view/d/hectare-land-with-water-meter-in-la/76voKpXhoUt8JJKHy1GZoR?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8003360478/00c0c_j2BLRdBFObI_0jc0aw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-04T09:25:18.579Z",
+      "id": "cdbeda0eaf72"
+    },
+    {
+      "title": "¡RESIDENCIA EN VENTA EN LOURDES, DANIEL FLORES, PÉREZ ZELEDÓN!",
+      "price_text": "₡155,000,000",
+      "price_usd": 310000,
+      "location": "hace 5 h5br",
+      "url": "https://www.craigslist.org/view/d/residencia-en-venta-en-lourdes-daniel/mxa9LMmcyvTvgvwoJUxddz?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8010663642/00b0b_2vYTQkuMbNI_0nm0hw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-04T09:25:18.636Z",
+      "id": "35ab463a135d"
+    },
+    {
+      "title": "Signature Two-Story Beachfront Penthouse - Crystal Sands 504 in Playa Langosta\n                Condo, Langosta, Guanacaste",
+      "price_text": "$4,100,000",
+      "price_usd": 4100000,
+      "location": "Condo, Langosta, Guanacaste",
+      "url": "https://www.coldwellbankercostarica.com/property/3-bed-condo-for-sale-in-langosta/14697",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-04T09:25:56.226Z",
+      "id": "f890ad02e280"
     }
   ],
-  "last_updated": "2026-12-03T14:17:09.923Z",
+  "last_updated": "2026-12-04T09:28:59.780Z",
   "total_count": 402
 }
