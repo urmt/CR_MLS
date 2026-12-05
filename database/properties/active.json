@@ -1,21 +1,6 @@
 {
   "properties": [
     {
-      "title": "Casa Avalon\n                Single Family Homes, Punta Leona, Puntarenas",
-      "price_text": "$4,050,000",
-      "price_usd": 4050000,
-      "location": "Single Family Homes, Punta Leona, Puntarenas",
-      "url": "https://www.coldwellbankercostarica.com/property/7-bed-single-family-homes-for-sale-in-punta-leona/14189",
-      "images": [
-        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-      ],
-      "source": "coldwell_banker_cr",
-      "source_name": "Coldwell Banker Costa Rica",
-      "category": "luxury",
-      "scraped_at": "2026-09-06T02:08:02.634Z",
-      "id": "1d0ab757dbe3"
-    },
-    {
       "title": "Boutique Hotel with Pool and Commercial Growth Potential in Santa Teresa\n                Hotel / Leisure, Santa Teresa, Puntarenas",
       "price_text": "$1,750,000",
       "price_usd": 1750000,
@@ -19621,6 +19606,6 @@
       "id": "8aa5e5c53c11"
     }
   ],
-  "last_updated": "2026-12-05T05:27:51.036Z",
+  "last_updated": "2026-12-05T05:28:21.583Z",
   "total_count": 402
 }

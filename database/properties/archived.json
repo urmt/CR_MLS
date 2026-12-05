@@ -94801,7 +94801,24 @@
       "id": "5a91cbe98fb2",
       "archived_at": "2026-12-04T09:29:25.863Z",
       "archive_reason": "90_day_auto_purge"
+    },
+    {
+      "title": "Casa Avalon\n                Single Family Homes, Punta Leona, Puntarenas",
+      "price_text": "$4,050,000",
+      "price_usd": 4050000,
+      "location": "Single Family Homes, Punta Leona, Puntarenas",
+      "url": "https://www.coldwellbankercostarica.com/property/7-bed-single-family-homes-for-sale-in-punta-leona/14189",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "luxury",
+      "scraped_at": "2026-09-06T02:08:02.634Z",
+      "id": "1d0ab757dbe3",
+      "archived_at": "2026-12-05T05:28:21.576Z",
+      "archive_reason": "90_day_auto_purge"
     }
   ],
-  "last_updated": "2026-12-04T09:29:25.873Z"
+  "last_updated": "2026-12-05T05:28:21.594Z"
 }
