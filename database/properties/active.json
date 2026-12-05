@@ -19619,8 +19619,23 @@
       "category": "luxury",
       "scraped_at": "2026-12-05T14:57:53.383Z",
       "id": "1d0ab757dbe3"
+    },
+    {
+      "title": "The Ultimate Boutique Beach Hotel in Playa Langosta\n                Hotel / Leisure, Tamarindo, Guanacaste",
+      "price_text": "$1,950,000",
+      "price_usd": 1950000,
+      "location": "Hotel / Leisure, Tamarindo, Guanacaste",
+      "url": "https://www.coldwellbankercostarica.com/property/12-bed-hotel-leisure-for-sale-in-tamarindo/15957",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-05T23:40:34.521Z",
+      "id": "2b03d513c164"
     }
   ],
-  "last_updated": "2026-12-05T15:01:22.784Z",
+  "last_updated": "2026-12-05T23:42:34.736Z",
   "total_count": 402
 }
