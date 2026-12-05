@@ -19604,8 +19604,23 @@
       "category": "land",
       "scraped_at": "2026-12-04T20:08:54.731Z",
       "id": "0da0539e0589"
+    },
+    {
+      "title": "Exclusive Hilltop Estate in Nosara | 4 Bed, 4.5 Bath on 2.5 Acres\n                Single Family Homes, Nosara, Guanacaste",
+      "price_text": "$4,200,000",
+      "price_usd": 4200000,
+      "location": "Single Family Homes, Nosara, Guanacaste",
+      "url": "https://www.coldwellbankercostarica.com/property/4-bed-single-family-homes-for-sale-in-nosara/15953",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "luxury",
+      "scraped_at": "2026-12-05T05:24:48.561Z",
+      "id": "8aa5e5c53c11"
     }
   ],
-  "last_updated": "2026-12-04T20:12:32.554Z",
+  "last_updated": "2026-12-05T05:27:51.036Z",
   "total_count": 402
 }
