@@ -19469,8 +19469,473 @@
       "category": "residential",
       "scraped_at": "2026-12-09T03:07:37.551Z",
       "id": "9f8bc709b9b7"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN SAN JOSE CERCA A LA CORTE. 36-183",
+      "price_text": "₡117,000,000",
+      "price_usd": 234000,
+      "location": "hace 5 h605ft2SAN JOSE, GOICOECHEA",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-san-jose-cerca-la/ehn4PFYzAqxqHDGxPeGG8S?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8007161406/00l0l_cDizyRr0bXW_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:44:59.539Z",
+      "id": "eb21042ce671"
+    },
+    {
+      "title": "QUINTA PARA VENTA, EN SAN RAMON. 36-197",
+      "price_text": "₡71,000,000",
+      "price_usd": 142000,
+      "location": "hace 5 h5058ft2ALAJUELA, SAN RAMON",
+      "url": "https://www.craigslist.org/view/d/quinta-para-venta-en-san-ramon/5sFUszVGZXrBf32TGaNDYG?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008486308/00707_2Y8RGyb9jO3_0hw0nm_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:44:59.562Z",
+      "id": "baca6c510c05"
+    },
+    {
+      "title": "HOTEL RURAL PARA VENTA, EN ALAJUELA 36-169-0069",
+      "price_text": "₡84,000,000",
+      "price_usd": 168000,
+      "location": "hace 5 h3700ft2ALAJUELA",
+      "url": "https://www.craigslist.org/view/d/hotel-rural-para-venta-en-alajuela/pqj9oMELSAEsqrYU8cp1jr?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8007107262/00R0R_l6qeSKLvahA_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:44:59.590Z",
+      "id": "17d64abbb1e7"
+    },
+    {
+      "title": "PROPIEDAD EN VENTA, EN ROHRMOSER. 33-285",
+      "price_text": "₡662,000,000",
+      "price_usd": 1324000,
+      "location": "hace 5 h698ft2SAN JOSE, ROHRMOSER",
+      "url": "https://www.craigslist.org/view/d/propiedad-en-venta-en-rohrmoser/8vL3NtDSDrnwPykXuTa4sN?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8006818947/00M0M_5QKHy55XtEP_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:44:59.660Z",
+      "id": "07ef7c95e2e9"
+    },
+    {
+      "title": "LOCAL COMERCIAL PARA VENTA, EN GUADALUPE. 34-179-0061",
+      "price_text": "₡353,000,000",
+      "price_usd": 706000,
+      "location": "hace 5 h980ft2SAN JOSE, GOICOECHEA, GUADALUPE",
+      "url": "https://www.craigslist.org/view/d/local-comercial-para-venta-en-guadalupe/fjudndHFeva48sWqQXdq3Q?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8006820513/00A0A_1MSbqLKOuii_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:44:59.690Z",
+      "id": "ca3700e77770"
+    },
+    {
+      "title": "CASA CON PISCINA, PARA VENTA, EN CURRIDABAT. 33-295",
+      "price_text": "₡219,000,000",
+      "price_usd": 438000,
+      "location": "hace 5 h5br360ft2SAN JOSE, CURRIDABAT",
+      "url": "https://www.craigslist.org/view/d/casa-con-piscina-para-venta-en/4GfTe6oCkYmygqgHP98jow?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:44:59.737Z",
+      "id": "451d63104534"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN SAN JOSE CERCA A LA CORTE. 36-183",
+      "price_text": "₡117,000,000",
+      "price_usd": 234000,
+      "location": "hace 5 h605ft2SAN JOSE, GOICOECHEA",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-san-jose-cerca-la/ehn4PFYzAqxqHDGxPeGG8S?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8007161406/00l0l_cDizyRr0bXW_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:04.479Z",
+      "id": "eb21042ce671"
+    },
+    {
+      "title": "QUINTA PARA VENTA, EN SAN RAMON. 36-197",
+      "price_text": "₡71,000,000",
+      "price_usd": 142000,
+      "location": "hace 5 h5058ft2ALAJUELA, SAN RAMON",
+      "url": "https://www.craigslist.org/view/d/quinta-para-venta-en-san-ramon/5sFUszVGZXrBf32TGaNDYG?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008486308/00707_2Y8RGyb9jO3_0hw0nm_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:04.500Z",
+      "id": "baca6c510c05"
+    },
+    {
+      "title": "HOTEL RURAL PARA VENTA, EN ALAJUELA 36-169-0069",
+      "price_text": "₡84,000,000",
+      "price_usd": 168000,
+      "location": "hace 5 h3700ft2ALAJUELA",
+      "url": "https://www.craigslist.org/view/d/hotel-rural-para-venta-en-alajuela/pqj9oMELSAEsqrYU8cp1jr?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8007107262/00R0R_l6qeSKLvahA_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:04.526Z",
+      "id": "17d64abbb1e7"
+    },
+    {
+      "title": "PROPIEDAD EN VENTA, EN ROHRMOSER. 33-285",
+      "price_text": "₡662,000,000",
+      "price_usd": 1324000,
+      "location": "hace 5 h698ft2SAN JOSE, ROHRMOSER",
+      "url": "https://www.craigslist.org/view/d/propiedad-en-venta-en-rohrmoser/8vL3NtDSDrnwPykXuTa4sN?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8006818947/00M0M_5QKHy55XtEP_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:04.589Z",
+      "id": "07ef7c95e2e9"
+    },
+    {
+      "title": "LOCAL COMERCIAL PARA VENTA, EN GUADALUPE. 34-179-0061",
+      "price_text": "₡353,000,000",
+      "price_usd": 706000,
+      "location": "hace 5 h980ft2SAN JOSE, GOICOECHEA, GUADALUPE",
+      "url": "https://www.craigslist.org/view/d/local-comercial-para-venta-en-guadalupe/fjudndHFeva48sWqQXdq3Q?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8006820513/00A0A_1MSbqLKOuii_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:04.619Z",
+      "id": "ca3700e77770"
+    },
+    {
+      "title": "CASA CON PISCINA, PARA VENTA, EN CURRIDABAT. 33-295",
+      "price_text": "₡219,000,000",
+      "price_usd": 438000,
+      "location": "hace 5 h5br360ft2SAN JOSE, CURRIDABAT",
+      "url": "https://www.craigslist.org/view/d/casa-con-piscina-para-venta-en/4GfTe6oCkYmygqgHP98jow?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:04.664Z",
+      "id": "451d63104534"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN SAN JOSE CERCA A LA CORTE. 36-183",
+      "price_text": "₡117,000,000",
+      "price_usd": 234000,
+      "location": "hace 5 h605ft2SAN JOSE, GOICOECHEA",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-san-jose-cerca-la/ehn4PFYzAqxqHDGxPeGG8S?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8007161406/00l0l_cDizyRr0bXW_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:09.384Z",
+      "id": "eb21042ce671"
+    },
+    {
+      "title": "QUINTA PARA VENTA, EN SAN RAMON. 36-197",
+      "price_text": "₡71,000,000",
+      "price_usd": 142000,
+      "location": "hace 5 h5058ft2ALAJUELA, SAN RAMON",
+      "url": "https://www.craigslist.org/view/d/quinta-para-venta-en-san-ramon/5sFUszVGZXrBf32TGaNDYG?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008486308/00707_2Y8RGyb9jO3_0hw0nm_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:09.405Z",
+      "id": "baca6c510c05"
+    },
+    {
+      "title": "HOTEL RURAL PARA VENTA, EN ALAJUELA 36-169-0069",
+      "price_text": "₡84,000,000",
+      "price_usd": 168000,
+      "location": "hace 5 h3700ft2ALAJUELA",
+      "url": "https://www.craigslist.org/view/d/hotel-rural-para-venta-en-alajuela/pqj9oMELSAEsqrYU8cp1jr?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8007107262/00R0R_l6qeSKLvahA_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:09.430Z",
+      "id": "17d64abbb1e7"
+    },
+    {
+      "title": "PROPIEDAD EN VENTA, EN ROHRMOSER. 33-285",
+      "price_text": "₡662,000,000",
+      "price_usd": 1324000,
+      "location": "hace 5 h698ft2SAN JOSE, ROHRMOSER",
+      "url": "https://www.craigslist.org/view/d/propiedad-en-venta-en-rohrmoser/8vL3NtDSDrnwPykXuTa4sN?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8006818947/00M0M_5QKHy55XtEP_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:09.490Z",
+      "id": "07ef7c95e2e9"
+    },
+    {
+      "title": "LOCAL COMERCIAL PARA VENTA, EN GUADALUPE. 34-179-0061",
+      "price_text": "₡353,000,000",
+      "price_usd": 706000,
+      "location": "hace 5 h980ft2SAN JOSE, GOICOECHEA, GUADALUPE",
+      "url": "https://www.craigslist.org/view/d/local-comercial-para-venta-en-guadalupe/fjudndHFeva48sWqQXdq3Q?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8006820513/00A0A_1MSbqLKOuii_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:09.518Z",
+      "id": "ca3700e77770"
+    },
+    {
+      "title": "CASA CON PISCINA, PARA VENTA, EN CURRIDABAT. 33-295",
+      "price_text": "₡219,000,000",
+      "price_usd": 438000,
+      "location": "hace 5 h5br360ft2SAN JOSE, CURRIDABAT",
+      "url": "https://www.craigslist.org/view/d/casa-con-piscina-para-venta-en/4GfTe6oCkYmygqgHP98jow?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:09.561Z",
+      "id": "451d63104534"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN SAN JOSE CERCA A LA CORTE. 36-183",
+      "price_text": "₡117,000,000",
+      "price_usd": 234000,
+      "location": "hace 5 h605ft2SAN JOSE, GOICOECHEA",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-san-jose-cerca-la/ehn4PFYzAqxqHDGxPeGG8S?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8007161406/00l0l_cDizyRr0bXW_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:14.273Z",
+      "id": "eb21042ce671"
+    },
+    {
+      "title": "QUINTA PARA VENTA, EN SAN RAMON. 36-197",
+      "price_text": "₡71,000,000",
+      "price_usd": 142000,
+      "location": "hace 5 h5058ft2ALAJUELA, SAN RAMON",
+      "url": "https://www.craigslist.org/view/d/quinta-para-venta-en-san-ramon/5sFUszVGZXrBf32TGaNDYG?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008486308/00707_2Y8RGyb9jO3_0hw0nm_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:14.293Z",
+      "id": "baca6c510c05"
+    },
+    {
+      "title": "HOTEL RURAL PARA VENTA, EN ALAJUELA 36-169-0069",
+      "price_text": "₡84,000,000",
+      "price_usd": 168000,
+      "location": "hace 5 h3700ft2ALAJUELA",
+      "url": "https://www.craigslist.org/view/d/hotel-rural-para-venta-en-alajuela/pqj9oMELSAEsqrYU8cp1jr?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8007107262/00R0R_l6qeSKLvahA_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:14.319Z",
+      "id": "17d64abbb1e7"
+    },
+    {
+      "title": "PROPIEDAD EN VENTA, EN ROHRMOSER. 33-285",
+      "price_text": "₡662,000,000",
+      "price_usd": 1324000,
+      "location": "hace 5 h698ft2SAN JOSE, ROHRMOSER",
+      "url": "https://www.craigslist.org/view/d/propiedad-en-venta-en-rohrmoser/8vL3NtDSDrnwPykXuTa4sN?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8006818947/00M0M_5QKHy55XtEP_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:14.379Z",
+      "id": "07ef7c95e2e9"
+    },
+    {
+      "title": "LOCAL COMERCIAL PARA VENTA, EN GUADALUPE. 34-179-0061",
+      "price_text": "₡353,000,000",
+      "price_usd": 706000,
+      "location": "hace 5 h980ft2SAN JOSE, GOICOECHEA, GUADALUPE",
+      "url": "https://www.craigslist.org/view/d/local-comercial-para-venta-en-guadalupe/fjudndHFeva48sWqQXdq3Q?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8006820513/00A0A_1MSbqLKOuii_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:14.408Z",
+      "id": "ca3700e77770"
+    },
+    {
+      "title": "CASA CON PISCINA, PARA VENTA, EN CURRIDABAT. 33-295",
+      "price_text": "₡219,000,000",
+      "price_usd": 438000,
+      "location": "hace 5 h5br360ft2SAN JOSE, CURRIDABAT",
+      "url": "https://www.craigslist.org/view/d/casa-con-piscina-para-venta-en/4GfTe6oCkYmygqgHP98jow?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:14.451Z",
+      "id": "451d63104534"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN SAN JOSE CERCA A LA CORTE. 36-183",
+      "price_text": "₡117,000,000",
+      "price_usd": 234000,
+      "location": "hace 5 h605ft2SAN JOSE, GOICOECHEA",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-san-jose-cerca-la/ehn4PFYzAqxqHDGxPeGG8S?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8007161406/00l0l_cDizyRr0bXW_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:19.164Z",
+      "id": "eb21042ce671"
+    },
+    {
+      "title": "QUINTA PARA VENTA, EN SAN RAMON. 36-197",
+      "price_text": "₡71,000,000",
+      "price_usd": 142000,
+      "location": "hace 5 h5058ft2ALAJUELA, SAN RAMON",
+      "url": "https://www.craigslist.org/view/d/quinta-para-venta-en-san-ramon/5sFUszVGZXrBf32TGaNDYG?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008486308/00707_2Y8RGyb9jO3_0hw0nm_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:19.185Z",
+      "id": "baca6c510c05"
+    },
+    {
+      "title": "HOTEL RURAL PARA VENTA, EN ALAJUELA 36-169-0069",
+      "price_text": "₡84,000,000",
+      "price_usd": 168000,
+      "location": "hace 5 h3700ft2ALAJUELA",
+      "url": "https://www.craigslist.org/view/d/hotel-rural-para-venta-en-alajuela/pqj9oMELSAEsqrYU8cp1jr?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8007107262/00R0R_l6qeSKLvahA_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:19.210Z",
+      "id": "17d64abbb1e7"
+    },
+    {
+      "title": "PROPIEDAD EN VENTA, EN ROHRMOSER. 33-285",
+      "price_text": "₡662,000,000",
+      "price_usd": 1324000,
+      "location": "hace 5 h698ft2SAN JOSE, ROHRMOSER",
+      "url": "https://www.craigslist.org/view/d/propiedad-en-venta-en-rohrmoser/8vL3NtDSDrnwPykXuTa4sN?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8006818947/00M0M_5QKHy55XtEP_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:19.270Z",
+      "id": "07ef7c95e2e9"
+    },
+    {
+      "title": "LOCAL COMERCIAL PARA VENTA, EN GUADALUPE. 34-179-0061",
+      "price_text": "₡353,000,000",
+      "price_usd": 706000,
+      "location": "hace 5 h980ft2SAN JOSE, GOICOECHEA, GUADALUPE",
+      "url": "https://www.craigslist.org/view/d/local-comercial-para-venta-en-guadalupe/fjudndHFeva48sWqQXdq3Q?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8006820513/00A0A_1MSbqLKOuii_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:19.298Z",
+      "id": "ca3700e77770"
+    },
+    {
+      "title": "CASA CON PISCINA, PARA VENTA, EN CURRIDABAT. 33-295",
+      "price_text": "₡219,000,000",
+      "price_usd": 438000,
+      "location": "hace 5 h5br360ft2SAN JOSE, CURRIDABAT",
+      "url": "https://www.craigslist.org/view/d/casa-con-piscina-para-venta-en/4GfTe6oCkYmygqgHP98jow?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T19:45:19.340Z",
+      "id": "451d63104534"
+    },
+    {
+      "title": "Casa Fantastica Luxury Mountain and Ocean View Villa\n                Single Family Homes, Manuel Antonio, Puntarenas",
+      "price_text": "$5,500,000",
+      "price_usd": 5500000,
+      "location": "Single Family Homes, Manuel Antonio, Puntarenas",
+      "url": "https://www.coldwellbankercostarica.com/property/10-bed-single-family-homes-for-sale-in-manuel-antonio/13617",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "luxury",
+      "scraped_at": "2026-12-09T19:45:46.231Z",
+      "id": "10b7cb2a9784"
     }
   ],
-  "last_updated": "2026-12-09T03:10:02.519Z",
+  "last_updated": "2026-12-09T19:48:53.706Z",
   "total_count": 402
 }
