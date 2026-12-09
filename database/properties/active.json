@@ -19919,8 +19919,23 @@
       "category": "residential",
       "scraped_at": "2026-12-07T17:58:20.086Z",
       "id": "0eb4e49b9f37"
+    },
+    {
+      "title": "Ocean View Boutique Hotel Near Cahuita\n                Hotel / Leisure, Cahuita, Limón",
+      "price_text": "$1,800,000",
+      "price_usd": 1800000,
+      "location": "Hotel / Leisure, Cahuita, Limón",
+      "url": "https://www.coldwellbankercostarica.com/property/4-bed-hotel-leisure-for-sale-in-cahuita/14964",
+      "images": [
+        "https://s3.amazonaws.com/propertybase-clients/00Dd0000000donbEAA/a0CRN00006zQnWX/zjgmpelkr/midres/Cover.jpeg"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-09T03:07:37.551Z",
+      "id": "9f8bc709b9b7"
     }
   ],
-  "last_updated": "2026-12-08T17:48:12.569Z",
+  "last_updated": "2026-12-09T03:09:31.222Z",
   "total_count": 402
 }
