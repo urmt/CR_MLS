@@ -1,81 +1,6 @@
 {
   "properties": [
     {
-      "title": "1,224 square meters residential lot",
-      "price_text": "₡45,000,000",
-      "price_usd": 90000,
-      "location": "hace 8 h1224ft2Liberia",
-      "url": "https://www.craigslist.org/view/d/1224-square-meters-residential-lot/6hdahkmaRXNGGSN3RMyjUA?lang=es&cc=mx",
-      "images": [
-        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "land",
-      "scraped_at": "2026-09-14T11:19:22.979Z",
-      "id": "772933ff106a"
-    },
-    {
-      "title": "1,224 square meters residential lot",
-      "price_text": "₡45,000,000",
-      "price_usd": 90000,
-      "location": "hace 8 h1224ft2Liberia",
-      "url": "https://www.craigslist.org/view/d/1224-square-meters-residential-lot/6hdahkmaRXNGGSN3RMyjUA?lang=es&cc=mx",
-      "images": [
-        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "land",
-      "scraped_at": "2026-09-14T11:19:27.813Z",
-      "id": "772933ff106a"
-    },
-    {
-      "title": "1,224 square meters residential lot",
-      "price_text": "₡45,000,000",
-      "price_usd": 90000,
-      "location": "hace 8 h1224ft2Liberia",
-      "url": "https://www.craigslist.org/view/d/1224-square-meters-residential-lot/6hdahkmaRXNGGSN3RMyjUA?lang=es&cc=mx",
-      "images": [
-        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "land",
-      "scraped_at": "2026-09-14T11:19:32.615Z",
-      "id": "772933ff106a"
-    },
-    {
-      "title": "1,224 square meters residential lot",
-      "price_text": "₡45,000,000",
-      "price_usd": 90000,
-      "location": "hace 8 h1224ft2Liberia",
-      "url": "https://www.craigslist.org/view/d/1224-square-meters-residential-lot/6hdahkmaRXNGGSN3RMyjUA?lang=es&cc=mx",
-      "images": [
-        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "land",
-      "scraped_at": "2026-09-14T11:19:37.402Z",
-      "id": "772933ff106a"
-    },
-    {
-      "title": "1,224 square meters residential lot",
-      "price_text": "₡45,000,000",
-      "price_usd": 90000,
-      "location": "hace 8 h1224ft2Liberia",
-      "url": "https://www.craigslist.org/view/d/1224-square-meters-residential-lot/6hdahkmaRXNGGSN3RMyjUA?lang=es&cc=mx",
-      "images": [
-        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "land",
-      "scraped_at": "2026-09-14T11:19:42.339Z",
-      "id": "772933ff106a"
-    },
-    {
       "title": "Casa Conta P - New Villa with Pool in San José de Pinilla, Guanacaste",
       "price_text": "₡192,500,000",
       "price_usd": 385000,
@@ -19951,6 +19876,6 @@
       "id": "78fcf11cb581"
     }
   ],
-  "last_updated": "2026-12-13T11:01:49.295Z",
+  "last_updated": "2026-12-13T15:20:12.489Z",
   "total_count": 402
 }
