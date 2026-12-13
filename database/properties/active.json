@@ -19649,8 +19649,308 @@
       "category": "residential",
       "scraped_at": "2026-12-12T04:53:30.841Z",
       "id": "dc1141bb6a83"
+    },
+    {
+      "title": "Beautiful condo house close to airport and route 1, 27 in Alajuela 506",
+      "price_text": "₡179,000,000",
+      "price_usd": 358000,
+      "location": "hace 7 h4br305ft2",
+      "url": "https://www.craigslist.org/view/d/beautiful-condo-house-close-to-airport/xy34PkVRk68WNvVzo3f8hV?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8015338074/00q0q_hUTiX7FJQKa_0CI0t2_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:16.814Z",
+      "id": "daad7aa9f446"
+    },
+    {
+      "title": "Tamarindo District",
+      "price_text": "₡6,750,000",
+      "price_usd": 13500,
+      "location": "12/13Tama/Pinilla",
+      "url": "https://www.craigslist.org/view/d/tamarindo-district/uWMcXNC6UVpFaaKz4ELEno?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8009798244/01717_dCXnvDvEgin_0oM0gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:16.857Z",
+      "id": "1a56d1ebb5b2"
+    },
+    {
+      "title": "Lot for sale Los Angeles de Santo Domingo, 2,270 sq. mtrs2",
+      "price_text": "₡150,000,000",
+      "price_usd": 300000,
+      "location": "12/122270ft2",
+      "url": "https://www.craigslist.org/view/d/lot-for-sale-los-angeles-de-santo/63WNpcFo3ZcAJLUaEXNRpG?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005122597/00404_dZMvDsQuTz_0tW0gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:16.941Z",
+      "id": "39daecfd086d"
+    },
+    {
+      "title": "Building for sale, downtwon San Jose 3,163 sq. mtrs",
+      "price_text": "₡4,500,000",
+      "price_usd": 9000,
+      "location": "12/123163ft2San Jose, near Plaza de La Cultura",
+      "url": "https://www.craigslist.org/view/d/building-for-sale-downtwon-san-jose/vti6Gm6G5JonG7rQEjzHyN?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005121967/00H0H_b7rqd6o0tPR_0o00gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:16.971Z",
+      "id": "78fcf11cb581"
+    },
+    {
+      "title": "Beautiful condo house close to airport and route 1, 27 in Alajuela 506",
+      "price_text": "₡179,000,000",
+      "price_usd": 358000,
+      "location": "hace 7 h4br305ft2",
+      "url": "https://www.craigslist.org/view/d/beautiful-condo-house-close-to-airport/xy34PkVRk68WNvVzo3f8hV?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8015338074/00q0q_hUTiX7FJQKa_0CI0t2_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:21.730Z",
+      "id": "daad7aa9f446"
+    },
+    {
+      "title": "Tamarindo District",
+      "price_text": "₡6,750,000",
+      "price_usd": 13500,
+      "location": "12/13Tama/Pinilla",
+      "url": "https://www.craigslist.org/view/d/tamarindo-district/uWMcXNC6UVpFaaKz4ELEno?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8009798244/01717_dCXnvDvEgin_0oM0gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:21.771Z",
+      "id": "1a56d1ebb5b2"
+    },
+    {
+      "title": "Lot for sale Los Angeles de Santo Domingo, 2,270 sq. mtrs2",
+      "price_text": "₡150,000,000",
+      "price_usd": 300000,
+      "location": "12/122270ft2",
+      "url": "https://www.craigslist.org/view/d/lot-for-sale-los-angeles-de-santo/63WNpcFo3ZcAJLUaEXNRpG?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005122597/00404_dZMvDsQuTz_0tW0gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:21.853Z",
+      "id": "39daecfd086d"
+    },
+    {
+      "title": "Building for sale, downtwon San Jose 3,163 sq. mtrs",
+      "price_text": "₡4,500,000",
+      "price_usd": 9000,
+      "location": "12/123163ft2San Jose, near Plaza de La Cultura",
+      "url": "https://www.craigslist.org/view/d/building-for-sale-downtwon-san-jose/vti6Gm6G5JonG7rQEjzHyN?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005121967/00H0H_b7rqd6o0tPR_0o00gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:21.886Z",
+      "id": "78fcf11cb581"
+    },
+    {
+      "title": "Beautiful condo house close to airport and route 1, 27 in Alajuela 506",
+      "price_text": "₡179,000,000",
+      "price_usd": 358000,
+      "location": "hace 7 h4br305ft2",
+      "url": "https://www.craigslist.org/view/d/beautiful-condo-house-close-to-airport/xy34PkVRk68WNvVzo3f8hV?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8015338074/00q0q_hUTiX7FJQKa_0CI0t2_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:26.647Z",
+      "id": "daad7aa9f446"
+    },
+    {
+      "title": "Tamarindo District",
+      "price_text": "₡6,750,000",
+      "price_usd": 13500,
+      "location": "12/13Tama/Pinilla",
+      "url": "https://www.craigslist.org/view/d/tamarindo-district/uWMcXNC6UVpFaaKz4ELEno?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8009798244/01717_dCXnvDvEgin_0oM0gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:26.686Z",
+      "id": "1a56d1ebb5b2"
+    },
+    {
+      "title": "Lot for sale Los Angeles de Santo Domingo, 2,270 sq. mtrs2",
+      "price_text": "₡150,000,000",
+      "price_usd": 300000,
+      "location": "12/122270ft2",
+      "url": "https://www.craigslist.org/view/d/lot-for-sale-los-angeles-de-santo/63WNpcFo3ZcAJLUaEXNRpG?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005122597/00404_dZMvDsQuTz_0tW0gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:26.767Z",
+      "id": "39daecfd086d"
+    },
+    {
+      "title": "Building for sale, downtwon San Jose 3,163 sq. mtrs",
+      "price_text": "₡4,500,000",
+      "price_usd": 9000,
+      "location": "12/123163ft2San Jose, near Plaza de La Cultura",
+      "url": "https://www.craigslist.org/view/d/building-for-sale-downtwon-san-jose/vti6Gm6G5JonG7rQEjzHyN?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005121967/00H0H_b7rqd6o0tPR_0o00gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:26.795Z",
+      "id": "78fcf11cb581"
+    },
+    {
+      "title": "Beautiful condo house close to airport and route 1, 27 in Alajuela 506",
+      "price_text": "₡179,000,000",
+      "price_usd": 358000,
+      "location": "hace 7 h4br305ft2",
+      "url": "https://www.craigslist.org/view/d/beautiful-condo-house-close-to-airport/xy34PkVRk68WNvVzo3f8hV?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8015338074/00q0q_hUTiX7FJQKa_0CI0t2_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:31.519Z",
+      "id": "daad7aa9f446"
+    },
+    {
+      "title": "Tamarindo District",
+      "price_text": "₡6,750,000",
+      "price_usd": 13500,
+      "location": "12/13Tama/Pinilla",
+      "url": "https://www.craigslist.org/view/d/tamarindo-district/uWMcXNC6UVpFaaKz4ELEno?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8009798244/01717_dCXnvDvEgin_0oM0gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:31.558Z",
+      "id": "1a56d1ebb5b2"
+    },
+    {
+      "title": "Lot for sale Los Angeles de Santo Domingo, 2,270 sq. mtrs2",
+      "price_text": "₡150,000,000",
+      "price_usd": 300000,
+      "location": "12/122270ft2",
+      "url": "https://www.craigslist.org/view/d/lot-for-sale-los-angeles-de-santo/63WNpcFo3ZcAJLUaEXNRpG?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005122597/00404_dZMvDsQuTz_0tW0gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:31.638Z",
+      "id": "39daecfd086d"
+    },
+    {
+      "title": "Building for sale, downtwon San Jose 3,163 sq. mtrs",
+      "price_text": "₡4,500,000",
+      "price_usd": 9000,
+      "location": "12/123163ft2San Jose, near Plaza de La Cultura",
+      "url": "https://www.craigslist.org/view/d/building-for-sale-downtwon-san-jose/vti6Gm6G5JonG7rQEjzHyN?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005121967/00H0H_b7rqd6o0tPR_0o00gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:31.667Z",
+      "id": "78fcf11cb581"
+    },
+    {
+      "title": "Beautiful condo house close to airport and route 1, 27 in Alajuela 506",
+      "price_text": "₡179,000,000",
+      "price_usd": 358000,
+      "location": "hace 7 h4br305ft2",
+      "url": "https://www.craigslist.org/view/d/beautiful-condo-house-close-to-airport/xy34PkVRk68WNvVzo3f8hV?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8015338074/00q0q_hUTiX7FJQKa_0CI0t2_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:36.396Z",
+      "id": "daad7aa9f446"
+    },
+    {
+      "title": "Tamarindo District",
+      "price_text": "₡6,750,000",
+      "price_usd": 13500,
+      "location": "12/13Tama/Pinilla",
+      "url": "https://www.craigslist.org/view/d/tamarindo-district/uWMcXNC6UVpFaaKz4ELEno?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8009798244/01717_dCXnvDvEgin_0oM0gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:36.439Z",
+      "id": "1a56d1ebb5b2"
+    },
+    {
+      "title": "Lot for sale Los Angeles de Santo Domingo, 2,270 sq. mtrs2",
+      "price_text": "₡150,000,000",
+      "price_usd": 300000,
+      "location": "12/122270ft2",
+      "url": "https://www.craigslist.org/view/d/lot-for-sale-los-angeles-de-santo/63WNpcFo3ZcAJLUaEXNRpG?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005122597/00404_dZMvDsQuTz_0tW0gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:36.526Z",
+      "id": "39daecfd086d"
+    },
+    {
+      "title": "Building for sale, downtwon San Jose 3,163 sq. mtrs",
+      "price_text": "₡4,500,000",
+      "price_usd": 9000,
+      "location": "12/123163ft2San Jose, near Plaza de La Cultura",
+      "url": "https://www.craigslist.org/view/d/building-for-sale-downtwon-san-jose/vti6Gm6G5JonG7rQEjzHyN?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8005121967/00H0H_b7rqd6o0tPR_0o00gw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-13T10:57:36.556Z",
+      "id": "78fcf11cb581"
     }
   ],
-  "last_updated": "2026-12-12T21:24:28.620Z",
+  "last_updated": "2026-12-13T11:01:18.863Z",
   "total_count": 402
 }
