@@ -1,81 +1,6 @@
 {
   "properties": [
     {
-      "title": "Casa Conta P - New Villa with Pool in San José de Pinilla, Guanacaste",
-      "price_text": "₡192,500,000",
-      "price_usd": 385000,
-      "location": "hace 5 h3br1709ft2San José de Pinilla, Guanacaste, Costa Rica",
-      "url": "https://www.craigslist.org/view/d/casa-conta-new-villa-with-pool-in-san/iXweWB29SKEJHdBAkFx8iV?lang=es&cc=mx",
-      "images": [
-        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "luxury",
-      "scraped_at": "2026-09-15T02:39:03.857Z",
-      "id": "8a9c2353f11a"
-    },
-    {
-      "title": "Casa Conta P - New Villa with Pool in San José de Pinilla, Guanacaste",
-      "price_text": "₡192,500,000",
-      "price_usd": 385000,
-      "location": "hace 5 h3br1709ft2San José de Pinilla, Guanacaste, Costa Rica",
-      "url": "https://www.craigslist.org/view/d/casa-conta-new-villa-with-pool-in-san/iXweWB29SKEJHdBAkFx8iV?lang=es&cc=mx",
-      "images": [
-        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "luxury",
-      "scraped_at": "2026-09-15T02:39:08.673Z",
-      "id": "8a9c2353f11a"
-    },
-    {
-      "title": "Casa Conta P - New Villa with Pool in San José de Pinilla, Guanacaste",
-      "price_text": "₡192,500,000",
-      "price_usd": 385000,
-      "location": "hace 5 h3br1709ft2San José de Pinilla, Guanacaste, Costa Rica",
-      "url": "https://www.craigslist.org/view/d/casa-conta-new-villa-with-pool-in-san/iXweWB29SKEJHdBAkFx8iV?lang=es&cc=mx",
-      "images": [
-        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "luxury",
-      "scraped_at": "2026-09-15T02:39:13.489Z",
-      "id": "8a9c2353f11a"
-    },
-    {
-      "title": "Casa Conta P - New Villa with Pool in San José de Pinilla, Guanacaste",
-      "price_text": "₡192,500,000",
-      "price_usd": 385000,
-      "location": "hace 5 h3br1709ft2San José de Pinilla, Guanacaste, Costa Rica",
-      "url": "https://www.craigslist.org/view/d/casa-conta-new-villa-with-pool-in-san/iXweWB29SKEJHdBAkFx8iV?lang=es&cc=mx",
-      "images": [
-        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "luxury",
-      "scraped_at": "2026-09-15T02:39:18.278Z",
-      "id": "8a9c2353f11a"
-    },
-    {
-      "title": "Casa Conta P - New Villa with Pool in San José de Pinilla, Guanacaste",
-      "price_text": "₡192,500,000",
-      "price_usd": 385000,
-      "location": "hace 5 h3br1709ft2San José de Pinilla, Guanacaste, Costa Rica",
-      "url": "https://www.craigslist.org/view/d/casa-conta-new-villa-with-pool-in-san/iXweWB29SKEJHdBAkFx8iV?lang=es&cc=mx",
-      "images": [
-        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "luxury",
-      "scraped_at": "2026-09-15T02:39:23.081Z",
-      "id": "8a9c2353f11a"
-    },
-    {
       "title": "Investment Opportunity: Tucan Hotel\n                Hotel / Leisure, Uvita, Puntarenas",
       "price_text": "$1,599,999",
       "price_usd": 1599999,
@@ -20026,6 +19951,6 @@
       "id": "71cf45b7e9ca"
     }
   ],
-  "last_updated": "2026-12-14T03:03:02.184Z",
+  "last_updated": "2026-12-14T03:03:30.544Z",
   "total_count": 402
 }
