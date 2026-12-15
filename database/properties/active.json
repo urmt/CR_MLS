@@ -19949,8 +19949,98 @@
       "category": "land",
       "scraped_at": "2026-12-14T02:59:15.265Z",
       "id": "71cf45b7e9ca"
+    },
+    {
+      "title": "INCOME-PRODUCING PROPERTY IN LIBERIA",
+      "price_text": "₡80,000,000",
+      "price_usd": 160000,
+      "location": "hace 3 h2br196ft2Liberia",
+      "url": "https://www.craigslist.org/view/d/income-producing-property-in-liberia/b6Dp3Q49jWUrb4M7H98cCL?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8016145233/00o0o_742yMlp08kO_0ew0aQ_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-14T23:59:15.941Z",
+      "id": "5df079819db1"
+    },
+    {
+      "title": "INCOME-PRODUCING PROPERTY IN LIBERIA",
+      "price_text": "₡80,000,000",
+      "price_usd": 160000,
+      "location": "hace 3 h2br196ft2Liberia",
+      "url": "https://www.craigslist.org/view/d/income-producing-property-in-liberia/b6Dp3Q49jWUrb4M7H98cCL?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8016145233/00o0o_742yMlp08kO_0ew0aQ_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-14T23:59:20.906Z",
+      "id": "5df079819db1"
+    },
+    {
+      "title": "INCOME-PRODUCING PROPERTY IN LIBERIA",
+      "price_text": "₡80,000,000",
+      "price_usd": 160000,
+      "location": "hace 3 h2br196ft2Liberia",
+      "url": "https://www.craigslist.org/view/d/income-producing-property-in-liberia/b6Dp3Q49jWUrb4M7H98cCL?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8016145233/00o0o_742yMlp08kO_0ew0aQ_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-14T23:59:25.813Z",
+      "id": "5df079819db1"
+    },
+    {
+      "title": "INCOME-PRODUCING PROPERTY IN LIBERIA",
+      "price_text": "₡80,000,000",
+      "price_usd": 160000,
+      "location": "hace 3 h2br196ft2Liberia",
+      "url": "https://www.craigslist.org/view/d/income-producing-property-in-liberia/b6Dp3Q49jWUrb4M7H98cCL?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8016145233/00o0o_742yMlp08kO_0ew0aQ_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-14T23:59:30.662Z",
+      "id": "5df079819db1"
+    },
+    {
+      "title": "INCOME-PRODUCING PROPERTY IN LIBERIA",
+      "price_text": "₡80,000,000",
+      "price_usd": 160000,
+      "location": "hace 3 h2br196ft2Liberia",
+      "url": "https://www.craigslist.org/view/d/income-producing-property-in-liberia/b6Dp3Q49jWUrb4M7H98cCL?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8016145233/00o0o_742yMlp08kO_0ew0aQ_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-14T23:59:35.570Z",
+      "id": "5df079819db1"
+    },
+    {
+      "title": "Unique Investment Opportunity | Commercial Space, Home & Cabin | Playa Negra\n                Commercial, Playa Negra, Guanacaste",
+      "price_text": "$985,000",
+      "price_usd": 985000,
+      "location": "Commercial, Playa Negra, Guanacaste",
+      "url": "https://www.coldwellbankercostarica.com/property/5-bed-commercial-for-sale-in-playa-negra/15731",
+      "images": [
+        "https://s3.amazonaws.com/propertybase-clients/00Dd0000000donbEAA/a0CRN00007p94n1/4r3wlkv9l/midres/Corazon%20V2%203b.jpg"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-15T00:00:58.984Z",
+      "id": "1cde04c3ccf4"
     }
   ],
-  "last_updated": "2026-12-14T03:03:30.544Z",
+  "last_updated": "2026-12-15T00:03:43.370Z",
   "total_count": 402
 }
