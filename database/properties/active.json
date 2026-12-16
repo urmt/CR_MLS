@@ -19574,8 +19574,83 @@
       "category": "luxury",
       "scraped_at": "2026-12-15T18:49:42.629Z",
       "id": "ea9bda128d63"
+    },
+    {
+      "title": "Commercial Land for Sale in Grecia, Costa Rica | Ideal for Logistics\n                Commercial, Grecia, Alajuela",
+      "price_text": "$3,185,000",
+      "price_usd": 3185000,
+      "location": "Commercial, Grecia, Alajuela",
+      "url": "https://www.coldwellbankercostarica.com/property/commercial-for-sale-in-grecia/14293",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-16T10:41:33.919Z",
+      "id": "fbdd451cebfc"
+    },
+    {
+      "title": "13% ROI -Established 16-Bed Turn-Key Biz\n                Commercial, Jaco, Puntarenas",
+      "price_text": "$1,999,999",
+      "price_usd": 1999999,
+      "location": "Commercial, Jaco, Puntarenas",
+      "url": "https://www.coldwellbankercostarica.com/property/8-bed-commercial-for-sale-in-jaco/15519",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-16T10:41:40.024Z",
+      "id": "79d50f9e8538"
+    },
+    {
+      "title": "Unique Commercial Brewery and Butterfly Sanctuary - A rare business opportunity!\n                Commercial, Montezuma, Puntarenas",
+      "price_text": "$795,000",
+      "price_usd": 795000,
+      "location": "Commercial, Montezuma, Puntarenas",
+      "url": "https://www.coldwellbankercostarica.com/property/4-bed-commercial-for-sale-in-montezuma/12367",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-16T10:41:59.487Z",
+      "id": "0577fb191b98"
+    },
+    {
+      "title": "13% ROI -Established 16-Bed Turn-Key Biz\n                Hotel / Leisure, Jaco, Puntarenas",
+      "price_text": "$1,999,999",
+      "price_usd": 1999999,
+      "location": "Hotel / Leisure, Jaco, Puntarenas",
+      "url": "https://www.coldwellbankercostarica.com/property/8-bed-hotel-leisure-for-sale-in-jaco/15613",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-16T10:42:25.708Z",
+      "id": "5e5e3ecc5f46"
+    },
+    {
+      "title": "Land for Sale - 50 Hectares Development Property | Atenas, Costa Rica\n                Land, Atenas, Alajuela",
+      "price_text": "$7,000,000",
+      "price_usd": 7000000,
+      "location": "Land, Atenas, Alajuela",
+      "url": "https://www.coldwellbankercostarica.com/property/land-for-sale-in-atenas/14265",
+      "images": [
+        "https://s3.amazonaws.com/propertybase-clients/00Dd0000000donbEAA/a0CRN00006F6k2K/evgxsx0w9/midres/20260313_132700.jpg"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-16T10:43:08.004Z",
+      "id": "645a571c34af"
     }
   ],
-  "last_updated": "2026-12-15T18:52:01.128Z",
+  "last_updated": "2026-12-16T10:44:45.245Z",
   "total_count": 402
 }
