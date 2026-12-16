@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-16T10:44:44.985Z",
+  "timestamp": "2026-12-16T20:42:29.012Z",
   "results": {
-    "new_properties": 5,
-    "duplicates": 340,
-    "errors": 9
+    "new_properties": 0,
+    "duplicates": 320,
+    "errors": 15
   }
 }
