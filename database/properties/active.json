@@ -19619,8 +19619,83 @@
       "category": "luxury",
       "scraped_at": "2026-12-18T03:22:57.717Z",
       "id": "ed4c81224c6b"
+    },
+    {
+      "title": "House to renovate, Barrio Don Bosco, San Jose 350 sq. mts.",
+      "price_text": "₡120,000,000",
+      "price_usd": 240000,
+      "location": "hace 21 min3br350ft2Barrio Don Bosco",
+      "url": "https://www.craigslist.org/view/d/house-to-renovate-barrio-don-bosco-san/s75jR4m4sHAoVS3WnWWwGq?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8017928460/00r0r_isQcsaauvvb_0oI0b6_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T11:48:41.799Z",
+      "id": "92d269153c73"
+    },
+    {
+      "title": "House to renovate, Barrio Don Bosco, San Jose 350 sq. mts.",
+      "price_text": "₡120,000,000",
+      "price_usd": 240000,
+      "location": "hace 21 min3br350ft2Barrio Don Bosco",
+      "url": "https://www.craigslist.org/view/d/house-to-renovate-barrio-don-bosco-san/s75jR4m4sHAoVS3WnWWwGq?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8017928460/00r0r_isQcsaauvvb_0oI0b6_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T11:48:46.770Z",
+      "id": "92d269153c73"
+    },
+    {
+      "title": "House to renovate, Barrio Don Bosco, San Jose 350 sq. mts.",
+      "price_text": "₡120,000,000",
+      "price_usd": 240000,
+      "location": "hace 22 min3br350ft2Barrio Don Bosco",
+      "url": "https://www.craigslist.org/view/d/house-to-renovate-barrio-don-bosco-san/s75jR4m4sHAoVS3WnWWwGq?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8017928460/00r0r_isQcsaauvvb_0oI0b6_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T11:48:51.685Z",
+      "id": "0914cc07db2f"
+    },
+    {
+      "title": "House to renovate, Barrio Don Bosco, San Jose 350 sq. mts.",
+      "price_text": "₡120,000,000",
+      "price_usd": 240000,
+      "location": "hace 22 min3br350ft2Barrio Don Bosco",
+      "url": "https://www.craigslist.org/view/d/house-to-renovate-barrio-don-bosco-san/s75jR4m4sHAoVS3WnWWwGq?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8017928460/00r0r_isQcsaauvvb_0oI0b6_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T11:48:56.596Z",
+      "id": "0914cc07db2f"
+    },
+    {
+      "title": "House to renovate, Barrio Don Bosco, San Jose 350 sq. mts.",
+      "price_text": "₡120,000,000",
+      "price_usd": 240000,
+      "location": "hace 22 min3br350ft2Barrio Don Bosco",
+      "url": "https://www.craigslist.org/view/d/house-to-renovate-barrio-don-bosco-san/s75jR4m4sHAoVS3WnWWwGq?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8017928460/00r0r_isQcsaauvvb_0oI0b6_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T11:49:01.452Z",
+      "id": "0914cc07db2f"
     }
   ],
-  "last_updated": "2026-12-18T03:26:56.463Z",
+  "last_updated": "2026-12-18T11:52:44.256Z",
   "total_count": 402
 }
