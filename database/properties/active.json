@@ -19379,8 +19379,248 @@
       "category": "land",
       "scraped_at": "2026-12-17T21:40:00.914Z",
       "id": "0d0c5af96ac2"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN PUNTARENAS. 36-286-77",
+      "price_text": "₡155,000,000",
+      "price_usd": 310000,
+      "location": "12/17380000ft2PUNTARENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-puntarenas/thBoMz7eC48A1VnF1UH2aP?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:02.489Z",
+      "id": "3ff147911b4c"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN SABANA LARGA, ATENAS. 36-286-75",
+      "price_text": "₡265,000,000",
+      "price_usd": 530000,
+      "location": "12/1730000ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-sabana-larga/dz71BGBicFHRPbqATRaLMa?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:02.531Z",
+      "id": "32b6e69f4c9a"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN CARRIZAL. 36-286-76",
+      "price_text": "₡265,000,000",
+      "price_usd": 530000,
+      "location": "12/1730000ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-carrizal/c86jaZT1X4WWumDqS61h7g?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:02.561Z",
+      "id": "a481075b1d99"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN PUNTARENAS. 36-286-77",
+      "price_text": "₡155,000,000",
+      "price_usd": 310000,
+      "location": "12/17380000ft2PUNTARENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-puntarenas/thBoMz7eC48A1VnF1UH2aP?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:07.440Z",
+      "id": "3ff147911b4c"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN SABANA LARGA, ATENAS. 36-286-75",
+      "price_text": "₡265,000,000",
+      "price_usd": 530000,
+      "location": "12/1730000ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-sabana-larga/dz71BGBicFHRPbqATRaLMa?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:07.480Z",
+      "id": "32b6e69f4c9a"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN CARRIZAL. 36-286-76",
+      "price_text": "₡265,000,000",
+      "price_usd": 530000,
+      "location": "12/1730000ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-carrizal/c86jaZT1X4WWumDqS61h7g?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:07.510Z",
+      "id": "a481075b1d99"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN PUNTARENAS. 36-286-77",
+      "price_text": "₡155,000,000",
+      "price_usd": 310000,
+      "location": "12/17380000ft2PUNTARENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-puntarenas/thBoMz7eC48A1VnF1UH2aP?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:12.354Z",
+      "id": "3ff147911b4c"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN SABANA LARGA, ATENAS. 36-286-75",
+      "price_text": "₡265,000,000",
+      "price_usd": 530000,
+      "location": "12/1730000ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-sabana-larga/dz71BGBicFHRPbqATRaLMa?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:12.394Z",
+      "id": "32b6e69f4c9a"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN CARRIZAL. 36-286-76",
+      "price_text": "₡265,000,000",
+      "price_usd": 530000,
+      "location": "12/1730000ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-carrizal/c86jaZT1X4WWumDqS61h7g?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:12.424Z",
+      "id": "a481075b1d99"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN PUNTARENAS. 36-286-77",
+      "price_text": "₡155,000,000",
+      "price_usd": 310000,
+      "location": "12/17380000ft2PUNTARENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-puntarenas/thBoMz7eC48A1VnF1UH2aP?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:17.264Z",
+      "id": "3ff147911b4c"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN SABANA LARGA, ATENAS. 36-286-75",
+      "price_text": "₡265,000,000",
+      "price_usd": 530000,
+      "location": "12/1730000ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-sabana-larga/dz71BGBicFHRPbqATRaLMa?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:17.305Z",
+      "id": "32b6e69f4c9a"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN CARRIZAL. 36-286-76",
+      "price_text": "₡265,000,000",
+      "price_usd": 530000,
+      "location": "12/1730000ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-carrizal/c86jaZT1X4WWumDqS61h7g?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:17.335Z",
+      "id": "a481075b1d99"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN PUNTARENAS. 36-286-77",
+      "price_text": "₡155,000,000",
+      "price_usd": 310000,
+      "location": "12/17380000ft2PUNTARENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-puntarenas/thBoMz7eC48A1VnF1UH2aP?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:22.223Z",
+      "id": "3ff147911b4c"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN SABANA LARGA, ATENAS. 36-286-75",
+      "price_text": "₡265,000,000",
+      "price_usd": 530000,
+      "location": "12/1730000ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-sabana-larga/dz71BGBicFHRPbqATRaLMa?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:22.265Z",
+      "id": "32b6e69f4c9a"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN CARRIZAL. 36-286-76",
+      "price_text": "₡265,000,000",
+      "price_usd": 530000,
+      "location": "12/1730000ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-carrizal/c86jaZT1X4WWumDqS61h7g?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-18T03:22:22.295Z",
+      "id": "a481075b1d99"
+    },
+    {
+      "title": "Architectural Hacienda Style Luxury Villa inTranquil Natural Oasis\n                Single Family Homes, Santa Ana, San Jose",
+      "price_text": "$3,900,000",
+      "price_usd": 3900000,
+      "location": "Single Family Homes, Santa Ana, San Jose",
+      "url": "https://www.coldwellbankercostarica.com/property/7-bed-single-family-homes-for-sale-in-santa-ana/13586",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "luxury",
+      "scraped_at": "2026-12-18T03:22:57.717Z",
+      "id": "ed4c81224c6b"
     }
   ],
-  "last_updated": "2026-12-17T21:43:49.775Z",
+  "last_updated": "2026-12-18T03:26:04.027Z",
   "total_count": 402
 }
