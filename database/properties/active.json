@@ -19694,8 +19694,38 @@
       "category": "residential",
       "scraped_at": "2026-12-18T11:49:01.452Z",
       "id": "0914cc07db2f"
+    },
+    {
+      "title": "Jardines Bianca Estate - Expansive Multi-Home Retreat on 5,000 m2\n                Single Family Homes, Samara, Guanacaste",
+      "price_text": "$3,900,000",
+      "price_usd": 3900000,
+      "location": "Single Family Homes, Samara, Guanacaste",
+      "url": "https://www.coldwellbankercostarica.com/property/10-bed-single-family-homes-for-sale-in-samara/13885",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "luxury",
+      "scraped_at": "2026-12-18T17:11:23.090Z",
+      "id": "b537c7d69cf7"
+    },
+    {
+      "title": "Luxury Villa in Malpais: Premier Vacation Home & Investment Opportunity\n                Single Family Homes, Malpais, Puntarenas",
+      "price_text": "$3,900,000",
+      "price_usd": 3900000,
+      "location": "Single Family Homes, Malpais, Puntarenas",
+      "url": "https://www.coldwellbankercostarica.com/property/5-bed-single-family-homes-for-sale-in-malpais/11404",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "luxury",
+      "scraped_at": "2026-12-18T17:11:23.181Z",
+      "id": "9dde125412c7"
     }
   ],
-  "last_updated": "2026-12-18T11:53:23.273Z",
+  "last_updated": "2026-12-18T17:14:32.419Z",
   "total_count": 402
 }
