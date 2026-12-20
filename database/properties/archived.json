@@ -97980,7 +97980,24 @@
       "id": "423a9c7fde58",
       "archived_at": "2026-12-19T20:49:25.635Z",
       "archive_reason": "90_day_auto_purge"
+    },
+    {
+      "title": "Boutique Hotel & Retreat Center Near Atenas\n                Commercial, Atenas, Alajuela",
+      "price_text": "$1,295,000",
+      "price_usd": 1295000,
+      "location": "Commercial, Atenas, Alajuela",
+      "url": "https://www.coldwellbankercostarica.com/property/13-bed-commercial-for-sale-in-atenas/15029",
+      "images": [
+        "https://s3.amazonaws.com/propertybase-clients/00Dd0000000donbEAA/a0CRN000072WDS6/f4sylz2gq/midres/IMG_20260617_093109.jpeg"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-09-21T02:34:20.843Z",
+      "id": "8be16ca2f6a8",
+      "archived_at": "2026-12-20T03:02:44.259Z",
+      "archive_reason": "90_day_auto_purge"
     }
   ],
-  "last_updated": "2026-12-19T20:49:25.645Z"
+  "last_updated": "2026-12-20T03:02:44.272Z"
 }

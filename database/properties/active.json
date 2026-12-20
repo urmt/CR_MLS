@@ -1,21 +1,6 @@
 {
   "properties": [
     {
-      "title": "Boutique Hotel & Retreat Center Near Atenas\n                Commercial, Atenas, Alajuela",
-      "price_text": "$1,295,000",
-      "price_usd": 1295000,
-      "location": "Commercial, Atenas, Alajuela",
-      "url": "https://www.coldwellbankercostarica.com/property/13-bed-commercial-for-sale-in-atenas/15029",
-      "images": [
-        "https://s3.amazonaws.com/propertybase-clients/00Dd0000000donbEAA/a0CRN000072WDS6/f4sylz2gq/midres/IMG_20260617_093109.jpeg"
-      ],
-      "source": "coldwell_banker_cr",
-      "source_name": "Coldwell Banker Costa Rica",
-      "category": "land",
-      "scraped_at": "2026-09-21T02:34:20.843Z",
-      "id": "8be16ca2f6a8"
-    },
-    {
       "title": "Beautiful House for Sale in Chachagua",
       "price_text": "₡30,000,000",
       "price_usd": 60000,
@@ -19621,6 +19606,6 @@
       "id": "729355260765"
     }
   ],
-  "last_updated": "2026-12-20T03:02:04.955Z",
+  "last_updated": "2026-12-20T03:02:44.261Z",
   "total_count": 402
 }
