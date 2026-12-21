@@ -1,81 +1,6 @@
 {
   "properties": [
     {
-      "title": "Commercial Building - Rental Income",
-      "price_text": "₡100",
-      "price_usd": 0,
-      "location": "hace 7 h5br4500ft2HWY 32 frontage - Cimarrones, Siquirres Costa Rica",
-      "url": "https://www.craigslist.org/view/d/commercial-building-rental-income/kf6ZWwJHcREYYtYFBLuJ8q?lang=es&cc=mx",
-      "images": [
-        "https://images.craigslist.org/d/7953420217/01212_1VaCUyctbiQ_0kE0fu_600x450.jpg"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "land",
-      "scraped_at": "2026-09-22T10:39:08.200Z",
-      "id": "7d775ed9d2ff"
-    },
-    {
-      "title": "Commercial Building - Rental Income",
-      "price_text": "₡100",
-      "price_usd": 0,
-      "location": "hace 7 h5br4500ft2HWY 32 frontage - Cimarrones, Siquirres Costa Rica",
-      "url": "https://www.craigslist.org/view/d/commercial-building-rental-income/kf6ZWwJHcREYYtYFBLuJ8q?lang=es&cc=mx",
-      "images": [
-        "https://images.craigslist.org/d/7953420217/01212_1VaCUyctbiQ_0kE0fu_600x450.jpg"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "land",
-      "scraped_at": "2026-09-22T10:39:13.266Z",
-      "id": "7d775ed9d2ff"
-    },
-    {
-      "title": "Commercial Building - Rental Income",
-      "price_text": "₡100",
-      "price_usd": 0,
-      "location": "hace 7 h5br4500ft2HWY 32 frontage - Cimarrones, Siquirres Costa Rica",
-      "url": "https://www.craigslist.org/view/d/commercial-building-rental-income/kf6ZWwJHcREYYtYFBLuJ8q?lang=es&cc=mx",
-      "images": [
-        "https://images.craigslist.org/d/7953420217/01212_1VaCUyctbiQ_0kE0fu_600x450.jpg"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "land",
-      "scraped_at": "2026-09-22T10:39:18.108Z",
-      "id": "7d775ed9d2ff"
-    },
-    {
-      "title": "Commercial Building - Rental Income",
-      "price_text": "₡100",
-      "price_usd": 0,
-      "location": "hace 7 h5br4500ft2HWY 32 frontage - Cimarrones, Siquirres Costa Rica",
-      "url": "https://www.craigslist.org/view/d/commercial-building-rental-income/kf6ZWwJHcREYYtYFBLuJ8q?lang=es&cc=mx",
-      "images": [
-        "https://images.craigslist.org/d/7953420217/01212_1VaCUyctbiQ_0kE0fu_600x450.jpg"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "land",
-      "scraped_at": "2026-09-22T10:39:23.106Z",
-      "id": "7d775ed9d2ff"
-    },
-    {
-      "title": "Commercial Building - Rental Income",
-      "price_text": "₡100",
-      "price_usd": 0,
-      "location": "hace 7 h5br4500ft2HWY 32 frontage - Cimarrones, Siquirres Costa Rica",
-      "url": "https://www.craigslist.org/view/d/commercial-building-rental-income/kf6ZWwJHcREYYtYFBLuJ8q?lang=es&cc=mx",
-      "images": [
-        "https://images.craigslist.org/d/7953420217/01212_1VaCUyctbiQ_0kE0fu_600x450.jpg"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "land",
-      "scraped_at": "2026-09-22T10:39:28.095Z",
-      "id": "7d775ed9d2ff"
-    },
-    {
       "title": "Property \"quinta\" type, Concepcion de San Rafael de Heredia, 8,227 mtr",
       "price_text": "₡350,000,000",
       "price_usd": 700000,
@@ -19531,6 +19456,6 @@
       "id": "fa705991636b"
     }
   ],
-  "last_updated": "2026-12-21T03:23:03.973Z",
+  "last_updated": "2026-12-21T13:58:02.223Z",
   "total_count": 402
 }
