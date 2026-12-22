@@ -19454,8 +19454,413 @@
       "category": "luxury",
       "scraped_at": "2026-12-22T13:16:52.638Z",
       "id": "1b7adb846a84"
+    },
+    {
+      "title": "RANCHO PARA VENTA, EN ATENAS. 36-286-74",
+      "price_text": "₡64,000,000",
+      "price_usd": 128000,
+      "location": "hace 3 h500ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/rancho-para-venta-en-atenas/md3mTn9j5zbq1ULzdXCDsD?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008501407/01111_cEn3WxmIZAt_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:17.419Z",
+      "id": "4e7e4fc07042"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN CARTAGO. 36-169-0062",
+      "price_text": "₡111,000,000",
+      "price_usd": 222000,
+      "location": "hace 3 h66116ft2CARTAGO",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-cartago/4rhT1G4jWYsr1XLQzSygKz?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008499454/00K0K_kQEKU50LXnv_0nm0hw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:17.484Z",
+      "id": "4af397b6e56b"
+    },
+    {
+      "title": "CASA PARA VENTA, EN GUAYABOS DE CURRIDABAT. 33-242",
+      "price_text": "₡278,000,000",
+      "price_usd": 556000,
+      "location": "hace 3 h4br600ft2SAN JOSE, CURRIDABAT",
+      "url": "https://www.craigslist.org/view/d/casa-para-venta-en-guayabos-de/wKhJakt6rHBhWfXry7tFH7?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:17.661Z",
+      "id": "6e3c4a0a3fe4"
+    },
+    {
+      "title": "CASA CAMPESTRE PARA VENTA, EN GUAPILES. 33-222",
+      "price_text": "₡95,000,000",
+      "price_usd": 190000,
+      "location": "hace 3 h4br300ft2LIMON, POCOCÍ, GUAPILES",
+      "url": "https://www.craigslist.org/view/d/casa-campestre-para-venta-en-guapiles/dHxJqwfSQm7v5K5Bqp4JFv?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:17.686Z",
+      "id": "8440633a1429"
+    },
+    {
+      "title": "CASA CAMPESTRE PARA VENTA, EN ATENAS. 33-291",
+      "price_text": "₡40,000,000",
+      "price_usd": 80000,
+      "location": "hace 3 h2br734ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/casa-campestre-para-venta-en-atenas/3KujqsxpMFnfv1ofjeuJtn?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:17.731Z",
+      "id": "05938ff38cdc"
+    },
+    {
+      "title": "RANCHO PARA VENTA, EN ATENAS. 36-286-74",
+      "price_text": "₡64,000,000",
+      "price_usd": 128000,
+      "location": "hace 3 h500ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/rancho-para-venta-en-atenas/md3mTn9j5zbq1ULzdXCDsD?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008501407/01111_cEn3WxmIZAt_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:22.480Z",
+      "id": "4e7e4fc07042"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN CARTAGO. 36-169-0062",
+      "price_text": "₡111,000,000",
+      "price_usd": 222000,
+      "location": "hace 3 h66116ft2CARTAGO",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-cartago/4rhT1G4jWYsr1XLQzSygKz?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008499454/00K0K_kQEKU50LXnv_0nm0hw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:22.529Z",
+      "id": "4af397b6e56b"
+    },
+    {
+      "title": "CASA PARA VENTA, EN GUAYABOS DE CURRIDABAT. 33-242",
+      "price_text": "₡278,000,000",
+      "price_usd": 556000,
+      "location": "hace 3 h4br600ft2SAN JOSE, CURRIDABAT",
+      "url": "https://www.craigslist.org/view/d/casa-para-venta-en-guayabos-de/wKhJakt6rHBhWfXry7tFH7?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:22.694Z",
+      "id": "6e3c4a0a3fe4"
+    },
+    {
+      "title": "CASA CAMPESTRE PARA VENTA, EN GUAPILES. 33-222",
+      "price_text": "₡95,000,000",
+      "price_usd": 190000,
+      "location": "hace 3 h4br300ft2LIMON, POCOCÍ, GUAPILES",
+      "url": "https://www.craigslist.org/view/d/casa-campestre-para-venta-en-guapiles/dHxJqwfSQm7v5K5Bqp4JFv?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:22.719Z",
+      "id": "8440633a1429"
+    },
+    {
+      "title": "CASA CAMPESTRE PARA VENTA, EN ATENAS. 33-291",
+      "price_text": "₡40,000,000",
+      "price_usd": 80000,
+      "location": "hace 3 h2br734ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/casa-campestre-para-venta-en-atenas/3KujqsxpMFnfv1ofjeuJtn?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:22.764Z",
+      "id": "05938ff38cdc"
+    },
+    {
+      "title": "RANCHO PARA VENTA, EN ATENAS. 36-286-74",
+      "price_text": "₡64,000,000",
+      "price_usd": 128000,
+      "location": "hace 3 h500ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/rancho-para-venta-en-atenas/md3mTn9j5zbq1ULzdXCDsD?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008501407/01111_cEn3WxmIZAt_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:27.476Z",
+      "id": "4e7e4fc07042"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN CARTAGO. 36-169-0062",
+      "price_text": "₡111,000,000",
+      "price_usd": 222000,
+      "location": "hace 3 h66116ft2CARTAGO",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-cartago/4rhT1G4jWYsr1XLQzSygKz?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008499454/00K0K_kQEKU50LXnv_0nm0hw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:27.524Z",
+      "id": "4af397b6e56b"
+    },
+    {
+      "title": "CASA PARA VENTA, EN GUAYABOS DE CURRIDABAT. 33-242",
+      "price_text": "₡278,000,000",
+      "price_usd": 556000,
+      "location": "hace 3 h4br600ft2SAN JOSE, CURRIDABAT",
+      "url": "https://www.craigslist.org/view/d/casa-para-venta-en-guayabos-de/wKhJakt6rHBhWfXry7tFH7?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:27.682Z",
+      "id": "6e3c4a0a3fe4"
+    },
+    {
+      "title": "CASA CAMPESTRE PARA VENTA, EN GUAPILES. 33-222",
+      "price_text": "₡95,000,000",
+      "price_usd": 190000,
+      "location": "hace 3 h4br300ft2LIMON, POCOCÍ, GUAPILES",
+      "url": "https://www.craigslist.org/view/d/casa-campestre-para-venta-en-guapiles/dHxJqwfSQm7v5K5Bqp4JFv?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:27.704Z",
+      "id": "8440633a1429"
+    },
+    {
+      "title": "CASA CAMPESTRE PARA VENTA, EN ATENAS. 33-291",
+      "price_text": "₡40,000,000",
+      "price_usd": 80000,
+      "location": "hace 3 h2br734ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/casa-campestre-para-venta-en-atenas/3KujqsxpMFnfv1ofjeuJtn?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:27.746Z",
+      "id": "05938ff38cdc"
+    },
+    {
+      "title": "RANCHO PARA VENTA, EN ATENAS. 36-286-74",
+      "price_text": "₡64,000,000",
+      "price_usd": 128000,
+      "location": "hace 3 h500ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/rancho-para-venta-en-atenas/md3mTn9j5zbq1ULzdXCDsD?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008501407/01111_cEn3WxmIZAt_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:32.529Z",
+      "id": "4e7e4fc07042"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN CARTAGO. 36-169-0062",
+      "price_text": "₡111,000,000",
+      "price_usd": 222000,
+      "location": "hace 3 h66116ft2CARTAGO",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-cartago/4rhT1G4jWYsr1XLQzSygKz?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008499454/00K0K_kQEKU50LXnv_0nm0hw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:32.611Z",
+      "id": "4af397b6e56b"
+    },
+    {
+      "title": "CASA PARA VENTA, EN GUAYABOS DE CURRIDABAT. 33-242",
+      "price_text": "₡278,000,000",
+      "price_usd": 556000,
+      "location": "hace 3 h4br600ft2SAN JOSE, CURRIDABAT",
+      "url": "https://www.craigslist.org/view/d/casa-para-venta-en-guayabos-de/wKhJakt6rHBhWfXry7tFH7?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:32.776Z",
+      "id": "6e3c4a0a3fe4"
+    },
+    {
+      "title": "CASA CAMPESTRE PARA VENTA, EN GUAPILES. 33-222",
+      "price_text": "₡95,000,000",
+      "price_usd": 190000,
+      "location": "hace 3 h4br300ft2LIMON, POCOCÍ, GUAPILES",
+      "url": "https://www.craigslist.org/view/d/casa-campestre-para-venta-en-guapiles/dHxJqwfSQm7v5K5Bqp4JFv?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:32.800Z",
+      "id": "8440633a1429"
+    },
+    {
+      "title": "CASA CAMPESTRE PARA VENTA, EN ATENAS. 33-291",
+      "price_text": "₡40,000,000",
+      "price_usd": 80000,
+      "location": "hace 3 h2br734ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/casa-campestre-para-venta-en-atenas/3KujqsxpMFnfv1ofjeuJtn?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:32.842Z",
+      "id": "05938ff38cdc"
+    },
+    {
+      "title": "RANCHO PARA VENTA, EN ATENAS. 36-286-74",
+      "price_text": "₡64,000,000",
+      "price_usd": 128000,
+      "location": "hace 3 h500ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/rancho-para-venta-en-atenas/md3mTn9j5zbq1ULzdXCDsD?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008501407/01111_cEn3WxmIZAt_08X06I_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:37.560Z",
+      "id": "4e7e4fc07042"
+    },
+    {
+      "title": "TERRENO PARA VENTA, EN CARTAGO. 36-169-0062",
+      "price_text": "₡111,000,000",
+      "price_usd": 222000,
+      "location": "hace 3 h66116ft2CARTAGO",
+      "url": "https://www.craigslist.org/view/d/terreno-para-venta-en-cartago/4rhT1G4jWYsr1XLQzSygKz?lang=es&cc=mx",
+      "images": [
+        "https://images.craigslist.org/d/8008499454/00K0K_kQEKU50LXnv_0nm0hw_600x450.jpg"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:37.607Z",
+      "id": "4af397b6e56b"
+    },
+    {
+      "title": "CASA PARA VENTA, EN GUAYABOS DE CURRIDABAT. 33-242",
+      "price_text": "₡278,000,000",
+      "price_usd": 556000,
+      "location": "hace 3 h4br600ft2SAN JOSE, CURRIDABAT",
+      "url": "https://www.craigslist.org/view/d/casa-para-venta-en-guayabos-de/wKhJakt6rHBhWfXry7tFH7?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:37.764Z",
+      "id": "6e3c4a0a3fe4"
+    },
+    {
+      "title": "CASA CAMPESTRE PARA VENTA, EN GUAPILES. 33-222",
+      "price_text": "₡95,000,000",
+      "price_usd": 190000,
+      "location": "hace 3 h4br300ft2LIMON, POCOCÍ, GUAPILES",
+      "url": "https://www.craigslist.org/view/d/casa-campestre-para-venta-en-guapiles/dHxJqwfSQm7v5K5Bqp4JFv?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:37.786Z",
+      "id": "8440633a1429"
+    },
+    {
+      "title": "CASA CAMPESTRE PARA VENTA, EN ATENAS. 33-291",
+      "price_text": "₡40,000,000",
+      "price_usd": 80000,
+      "location": "hace 3 h2br734ft2ALAJUELA, ATENAS",
+      "url": "https://www.craigslist.org/view/d/casa-campestre-para-venta-en-atenas/3KujqsxpMFnfv1ofjeuJtn?lang=es&cc=mx",
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAAtJREFUGFdjYAACAAAFAAGq1chRAAAAAElFTkSuQmCC"
+      ],
+      "source": "craigslist_cr",
+      "source_name": "Craigslist Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-22T22:39:37.830Z",
+      "id": "05938ff38cdc"
+    },
+    {
+      "title": "Waldorf Astoria 5-Bedroom Two-Story Estate Homes\n                Single Family Homes, Papagayo Gulf, Guanacaste",
+      "price_text": "$11,750,000",
+      "price_usd": 11750000,
+      "location": "Single Family Homes, Papagayo Gulf, Guanacaste",
+      "url": "https://www.coldwellbankercostarica.com/property/5-bed-single-family-homes-for-sale-in-papagayo-gulf/15064",
+      "images": [
+        "https://s3.amazonaws.com/propertybase-clients/00Dd0000000donbEAA/a0CRN000074Jdeh/p5ub6lues/midres/1.jpg"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "luxury",
+      "scraped_at": "2026-12-22T22:41:40.153Z",
+      "id": "1d0884534e02"
+    },
+    {
+      "title": "Waldorf Astoria 5-Bedroom Three-Story Estate Homes\n                Single Family Homes, Papagayo Gulf, Guanacaste",
+      "price_text": "$9,600,000",
+      "price_usd": 9600000,
+      "location": "Single Family Homes, Papagayo Gulf, Guanacaste",
+      "url": "https://www.coldwellbankercostarica.com/property/5-bed-single-family-homes-for-sale-in-papagayo-gulf/15077",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "luxury",
+      "scraped_at": "2026-12-22T22:41:40.500Z",
+      "id": "0325df0a51ba"
     }
   ],
-  "last_updated": "2026-12-22T13:19:01.202Z",
+  "last_updated": "2026-12-22T22:43:06.655Z",
   "total_count": 402
 }
