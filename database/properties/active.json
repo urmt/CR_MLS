@@ -19769,8 +19769,38 @@
       "category": "luxury",
       "scraped_at": "2026-12-22T22:41:40.500Z",
       "id": "0325df0a51ba"
+    },
+    {
+      "title": "Premier Luxury Estate in the Mountains of Perez Zeledon\n                Single Family Homes, Perez Zeledon, San Jose",
+      "price_text": "$5,500,000",
+      "price_usd": 5500000,
+      "location": "Single Family Homes, Perez Zeledon, San Jose",
+      "url": "https://www.coldwellbankercostarica.com/property/19-bed-single-family-homes-for-sale-in-perez-zeledon/11127",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "luxury",
+      "scraped_at": "2026-12-23T22:27:25.754Z",
+      "id": "6986059959cf"
+    },
+    {
+      "title": "SALE, Commercial, Office, Building near Courthouse, San Jose, Opportunity\n                Commercial, San Jose, San Jose",
+      "price_text": "$790,000",
+      "price_usd": 790000,
+      "location": "Commercial, San Jose, San Jose",
+      "url": "https://www.coldwellbankercostarica.com/property/21-bed-commercial-for-sale-in-san-jose/2053",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-23T22:28:08.764Z",
+      "id": "033149806f8a"
     }
   ],
-  "last_updated": "2026-12-23T12:59:52.999Z",
+  "last_updated": "2026-12-23T22:30:42.033Z",
   "total_count": 402
 }
