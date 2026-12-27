@@ -19874,8 +19874,23 @@
       "category": "luxury",
       "scraped_at": "2026-12-24T22:22:27.442Z",
       "id": "e9f3eaa0725f"
+    },
+    {
+      "title": "Villa Summer Paradise, Next Level Ocean View, Extra 1/4 acre Ocean View Lot\n                Single Family Homes, Nosara, Guanacaste",
+      "price_text": "POA",
+      "price_usd": null,
+      "location": "Single Family Homes, Nosara, Guanacaste",
+      "url": "https://www.coldwellbankercostarica.com/property/5-bed-single-family-homes-for-sale-in-nosara/16057",
+      "images": [
+        "https://s3.amazonaws.com/propertybase-clients/00Dd0000000donbEAA/a0Cjz00000VtnCW/41p2epc6v/midres/0R6A1698-HDR.jpg"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "luxury",
+      "scraped_at": "2026-12-27T03:40:37.336Z",
+      "id": "7bcd6973704d"
     }
   ],
-  "last_updated": "2026-12-26T21:19:32.301Z",
+  "last_updated": "2026-12-27T03:42:23.862Z",
   "total_count": 402
 }
