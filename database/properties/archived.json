@@ -98728,7 +98728,24 @@
       "id": "b3c5df0b711e",
       "archived_at": "2026-12-27T12:29:32.379Z",
       "archive_reason": "90_day_auto_purge"
+    },
+    {
+      "title": "Gaia Hotel & Reserve: Prime Five-Star Investment Opportunity in Costa Rica\n                Hotel / Leisure, Manuel Antonio, Puntarenas",
+      "price_text": "$10,000,000",
+      "price_usd": 10000000,
+      "location": "Hotel / Leisure, Manuel Antonio, Puntarenas",
+      "url": "https://www.coldwellbankercostarica.com/property/24-bed-hotel-leisure-for-sale-in-manuel-antonio/14383",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-09-28T12:29:55.788Z",
+      "id": "b3c5df0b711e",
+      "archived_at": "2026-12-27T21:48:22.607Z",
+      "archive_reason": "90_day_auto_purge"
     }
   ],
-  "last_updated": "2026-12-27T12:29:32.391Z"
+  "last_updated": "2026-12-27T21:48:22.619Z"
 }
