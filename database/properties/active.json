@@ -19784,8 +19784,23 @@
       "category": "luxury",
       "scraped_at": "2026-12-29T22:59:54.975Z",
       "id": "30f0020d9cda"
+    },
+    {
+      "title": "Hotel Vista Las Islas\n                Hotel / Leisure, Puntarenas, Puntarenas",
+      "price_text": "$2,400,000",
+      "price_usd": 2400000,
+      "location": "Hotel / Leisure, Puntarenas, Puntarenas",
+      "url": "https://www.coldwellbankercostarica.com/property/18-bed-hotel-leisure-for-sale-in-puntarenas/13747",
+      "images": [
+        "https://s3.amazonaws.com/propertybase-clients/00Dd0000000donbEAA/a0Cd000000qazom/zutfjcyvf/midres/slider-home-01-1%201.png"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-30T04:20:39.423Z",
+      "id": "717c79619912"
     }
   ],
-  "last_updated": "2026-12-29T23:02:15.009Z",
+  "last_updated": "2026-12-30T04:22:47.213Z",
   "total_count": 402
 }
