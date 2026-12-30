@@ -19649,8 +19649,23 @@
       "category": "residential",
       "scraped_at": "2026-12-30T04:20:39.423Z",
       "id": "717c79619912"
+    },
+    {
+      "title": "Boutique Hotel Patanemo | Playa Avellanas, Guanacaste\n                Hotel / Leisure, Avellanas, Guanacaste",
+      "price_text": "$3,290,000",
+      "price_usd": 3290000,
+      "location": "Hotel / Leisure, Avellanas, Guanacaste",
+      "url": "https://www.coldwellbankercostarica.com/property/10-bed-hotel-leisure-for-sale-in-avellanas/16080",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-12-30T23:09:15.409Z",
+      "id": "5eaf5447fdaa"
     }
   ],
-  "last_updated": "2026-12-30T13:32:23.711Z",
+  "last_updated": "2026-12-30T23:11:30.218Z",
   "total_count": 402
 }
