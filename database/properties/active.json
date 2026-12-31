@@ -19589,8 +19589,23 @@
       "category": "residential",
       "scraped_at": "2026-12-31T13:44:27.197Z",
       "id": "47a7d8f63b6d"
+    },
+    {
+      "title": "Prime Commercial Land for Sale Near SJO Airport, Alajuela, Costa Rica\n                Land, Alajuela, Alajuela",
+      "price_text": "$9,000,000",
+      "price_usd": 9000000,
+      "location": "Land, Alajuela, Alajuela",
+      "url": "https://www.coldwellbankercostarica.com/property/land-for-sale-in-alajuela/5307",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "land",
+      "scraped_at": "2026-12-31T23:01:17.671Z",
+      "id": "9f136666b2c4"
     }
   ],
-  "last_updated": "2026-12-31T13:47:21.668Z",
+  "last_updated": "2026-12-31T23:02:46.448Z",
   "total_count": 402
 }
