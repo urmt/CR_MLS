@@ -99357,7 +99357,24 @@
       "id": "ba919707a48a",
       "archived_at": "2026-12-30T23:12:08.694Z",
       "archive_reason": "90_day_auto_purge"
+    },
+    {
+      "title": "Turnkey Boutique Hotel & Resort Investment in Herradura, Costa Rica\n                Hotel / Leisure, Herradura, Puntarenas",
+      "price_text": "$3,200,000",
+      "price_usd": 3200000,
+      "location": "Hotel / Leisure, Herradura, Puntarenas",
+      "url": "https://www.coldwellbankercostarica.com/property/28-bed-hotel-leisure-for-sale-in-herradura/15115",
+      "images": [
+        "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+      ],
+      "source": "coldwell_banker_cr",
+      "source_name": "Coldwell Banker Costa Rica",
+      "category": "residential",
+      "scraped_at": "2026-10-02T03:21:08.738Z",
+      "id": "47a7d8f63b6d",
+      "archived_at": "2026-12-31T04:34:42.889Z",
+      "archive_reason": "90_day_auto_purge"
     }
   ],
-  "last_updated": "2026-12-30T23:12:08.707Z"
+  "last_updated": "2026-12-31T04:34:42.900Z"
 }
