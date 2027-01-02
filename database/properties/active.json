@@ -1,81 +1,6 @@
 {
   "properties": [
     {
-      "title": "Income Producing Property Jaco Costa Linda",
-      "price_text": "₡115,000,000",
-      "price_usd": 230000,
-      "location": "hace 1 h",
-      "url": "https://www.craigslist.org/view/d/income-producing-property-jaco-costa/jcJ4HySK5fiYD3pcgsS3ev?lang=es&cc=mx",
-      "images": [
-        "https://images.craigslist.org/d/7977636114/00c0c_kUwjBOP0DfS_0oM0gw_600x450.jpg"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "residential",
-      "scraped_at": "2026-10-04T03:33:27.463Z",
-      "id": "0bc61409d9ff"
-    },
-    {
-      "title": "Income Producing Property Jaco Costa Linda",
-      "price_text": "₡115,000,000",
-      "price_usd": 230000,
-      "location": "hace 1 h",
-      "url": "https://www.craigslist.org/view/d/income-producing-property-jaco-costa/jcJ4HySK5fiYD3pcgsS3ev?lang=es&cc=mx",
-      "images": [
-        "https://images.craigslist.org/d/7977636114/00c0c_kUwjBOP0DfS_0oM0gw_600x450.jpg"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "residential",
-      "scraped_at": "2026-10-04T03:33:32.359Z",
-      "id": "0bc61409d9ff"
-    },
-    {
-      "title": "Income Producing Property Jaco Costa Linda",
-      "price_text": "₡115,000,000",
-      "price_usd": 230000,
-      "location": "hace 1 h",
-      "url": "https://www.craigslist.org/view/d/income-producing-property-jaco-costa/jcJ4HySK5fiYD3pcgsS3ev?lang=es&cc=mx",
-      "images": [
-        "https://images.craigslist.org/d/7977636114/00c0c_kUwjBOP0DfS_0oM0gw_600x450.jpg"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "residential",
-      "scraped_at": "2026-10-04T03:33:37.239Z",
-      "id": "0bc61409d9ff"
-    },
-    {
-      "title": "Income Producing Property Jaco Costa Linda",
-      "price_text": "₡115,000,000",
-      "price_usd": 230000,
-      "location": "hace 1 h",
-      "url": "https://www.craigslist.org/view/d/income-producing-property-jaco-costa/jcJ4HySK5fiYD3pcgsS3ev?lang=es&cc=mx",
-      "images": [
-        "https://images.craigslist.org/d/7977636114/00c0c_kUwjBOP0DfS_0oM0gw_600x450.jpg"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "residential",
-      "scraped_at": "2026-10-04T03:33:42.111Z",
-      "id": "0bc61409d9ff"
-    },
-    {
-      "title": "Income Producing Property Jaco Costa Linda",
-      "price_text": "₡115,000,000",
-      "price_usd": 230000,
-      "location": "hace 1 h",
-      "url": "https://www.craigslist.org/view/d/income-producing-property-jaco-costa/jcJ4HySK5fiYD3pcgsS3ev?lang=es&cc=mx",
-      "images": [
-        "https://images.craigslist.org/d/7977636114/00c0c_kUwjBOP0DfS_0oM0gw_600x450.jpg"
-      ],
-      "source": "craigslist_cr",
-      "source_name": "Craigslist Costa Rica",
-      "category": "residential",
-      "scraped_at": "2026-10-04T03:33:46.978Z",
-      "id": "0bc61409d9ff"
-    },
-    {
       "title": "Casa en Bebedero de Escazú con la mejor vista al Valle Central",
       "price_text": "₡1,060,300,000",
       "price_usd": 2120600,
@@ -19606,6 +19531,6 @@
       "id": "9f136666b2c4"
     }
   ],
-  "last_updated": "2027-01-01T23:06:41.283Z",
+  "last_updated": "2027-01-02T04:17:35.914Z",
   "total_count": 402
 }
